@@ -1,88 +1,77 @@
-# Momo — Technical Character Model Sheet Brief
+# Momo — Character Model Sheet Specification
 
 **Asset ID:** CHAR-MOMO  
-**Document status:** MODEL-SHEET BRIEF — VISUAL EXTRACTION PENDING  
+**Document status:** VISUAL BASELINE EXTRACTED — TECHNICAL VIEWS PENDING  
 **Character profile:** [Narrative character profile](../../../../CHARACTER_MOMO.md)  
-**Visual authority:** The accepted five-character reference board.  
-**Asset state:** APPROVED baseline only; technical model not yet approved or production-ready.
+**Visual authority:** *The Chaos Crew Character Lineup* — accepted reference board in the project Library.  
+**Asset state:** APPROVED visual direction; not yet a production-ready 3D model or final technical turnaround.
 
-## 1. Narrative identity
+## 1. Character identity
 
-Gentle, food-loving, curious, clumsy and extremely strong. Arc: learns gentleness is strength and uses power deliberately.
+**Board title:** Momo — The Gentle Giant  
+**Story role:** Gentle, food-loving, curious and clumsy, with extraordinary strength. Learns that gentleness is strength and uses power deliberately.
 
-The narrative profile defines personality, dramatic function, relationships and performance. It does not override the accepted visual reference board.
+## 2. Locked appearance extracted from the accepted board
 
-## 2. Visual source-of-truth rule
+- **Species/read:** Large orange furry fantasy creature. The design is warm, bulky and friendly, not threatening.
+- **Silhouette:** Broad, heavy, rounded body with a large head, thick arms and legs, and a soft mass of orange fur. Momo is visibly much larger and heavier than Bobo and Zig.
+- **Fur:** Dense shaggy orange/russet fur with layered clumps and a soft outline. Preserve the fluffy volume; do not simplify to smooth orange skin.
+- **Head and face:** Large expressive eyes, wide joyful mouth with prominent visible teeth, broad muzzle and a friendly goofy grin.
+- **Horns:** Two short curved horns are visible on the head. Keep their placement and scale restrained; they are not oversized weapons.
+- **Costume:** Brown adventure harness/straps crossing the torso, with practical belt/fastening details. Keep the harness legible against the orange fur and consistent in routing.
+- **Palette direction:** Saturated orange and warm amber fur, darker orange/brown shadows, brown leather-like harness, warm cream teeth and dark facial details. Exact numeric colour values remain pending.
+- **Material direction:** Soft groomed fur; slightly rough matte harness material; glossy eyes; hard, subtly textured horn surface.
+- **Pose/personality read:** Big open smile, raised hand/thumb-up energy and relaxed friendliness. Physical scale should communicate strength without menace.
 
-The accepted reference board was approved after all earlier visual designs were discarded. Extract the actual appearance from that board. Do not recreate the earlier proposed shorthand or infer visual features from the character's name, role or personality.
+## 3. Design invariants
 
-The exact board image and its detailed appearance are not currently available in the project files retrieved for this task. Consequently, the fields below are deliberately marked pending rather than guessed. Attach or locate the accepted board before completing visual specifications.
+1. Preserve the large, broad, rounded orange-furred silhouette.
+2. Keep the two short curved horns in the approved position and proportion.
+3. Preserve the friendly large-eyed face and broad toothy smile.
+4. Keep the brown cross-body harness/strap system and its visible attachment details.
+5. Do not make Momo lean, sharp, spiky or predatory; mass and softness are essential.
+6. Physical comedy may squash and wobble the fur volume, but must not permanently change body proportions or horn placement.
 
-## 3. Required visual model sheet
+## 4. Model-sheet deliverables
 
-| View / deliverable | Required content | Status |
+| Deliverable | Required specification | Status |
 |---|---|---|
-| Hero view | Approved neutral three-quarter view | Pending board extraction |
-| Front | Exact front silhouette, anatomy and proportions | Pending |
-| Side | Exact profile and depth relationships | Pending |
-| Back | Rear anatomy, markings and construction | Pending |
-| Opposite three-quarter | Confirm form consistency | Pending |
-| Expression sheet | Neutral, joy, worry, anger, surprise, sadness, determination and comedy extremes | Pending |
-| Mouth shapes | Dialogue phonemes and closed/rest shapes, if applicable | Pending |
-| Pose sheet | Neutral, signature pose, locomotion extremes and emotional acting poses | Pending |
-| Scale chart | Relative height/volume against all four other principal characters | Pending |
-| Palette sheet | Named swatches with approved HEX/RGB/linear values | Pending |
-| Material sheet | Surface response, roughness, sheen, translucency and texture treatment | Pending |
-| Construction notes | Anatomy, joints, deformation zones and silhouette invariants | Pending |
+| Hero three-quarter | Match accepted board's large orange creature | Visual baseline extracted |
+| Front / side / back | Resolve belly/chest volume, horn profile, limb thickness and harness routing | To draw and approve |
+| Opposite three-quarter | Confirm symmetry/asymmetry and strap attachments | To draw |
+| Expression sheet | Neutral, delighted, hungry, curious, embarrassed, worried, determined, startled, apologetic | To draw |
+| Mouth shapes | Rest, broad grin, open laugh, speech phonemes, closed and surprised shapes | To draw |
+| Pose sheet | Gentle wave, careful lifting, accidental bump, sitting, protective stance, food-related comedy | To draw |
+| Scale chart | Establish height and body volume relative to the full ensemble | To establish |
+| Palette/material chart | Numeric fur and horn colours; fur groom and harness material | To approve |
+| Construction sheet | Fur regions, horn roots, shoulder/hip joints, hand construction and harness attachment | To document |
 
-## 4. Locked visual attributes to transcribe
+## 5. Rig and animation notes
 
-Do not fill these until verified against the accepted board:
+- Use volume-preserving deformation for the large torso and limbs.
+- Fur needs secondary motion, but should not obscure facial acting or hand contact.
+- Horns must remain anchored and stable during squash/stretch.
+- Harness straps should follow body deformation without clipping through fur or changing their approved route.
+- Hands must support both delicate handling and strong contact poses.
+- Footfalls and body settles should communicate weight while keeping movement charming rather than destructive.
 
-- Overall silhouette and distinctive outline.
-- Head/body ratio and exact proportions.
-- Limb count, placement, length, joints and construction.
-- Eyes, pupils, mouth, facial layout and expression range.
-- Appendages, ears, horns, tails, wings or other features only if visible on the board.
-- Primary, secondary and accent colours.
-- Surface type, material, texture and finish.
-- Distinctive markings, patterns and asymmetries.
-- Relative scale and volume compared with the ensemble.
-- Any accessories or costume elements shown.
-- Details visible only from front, side or rear views (these require approved design interpretation, not invention).
+## 6. Continuity / approval checklist
 
-## 5. Animation and rigging preparation
+- [ ] Hero model matches the accepted board.
+- [ ] Orange fur hue, groom and volume are consistent.
+- [ ] Horn count, curve, scale and placement remain consistent.
+- [ ] Harness layout and attachment points match across views.
+- [ ] Face retains its friendly, open expression range.
+- [ ] Front, side, back and three-quarter views describe one model.
+- [ ] Relative height and body mass are established against all four companions.
+- [ ] Deformation tests preserve the character's soft silhouette.
+- [ ] Creative approval is separate from rig/technical validation.
 
-After visual extraction and approval, document:
+## 7. Version record
 
-- Neutral rest pose and centre of gravity.
-- Locomotion cycle requirements and contact points.
-- Facial control requirements and eye direction.
-- Deformation limits and silhouette-preservation rules.
-- Secondary motion and follow-through.
-- Comedy-specific physical performance without changing model proportions.
-- Contact, interaction and scale constraints when paired with other characters.
-- Required rig tests and approved export formats.
+| Version | State | Change |
+|---|---|---|
+| v0.1 | Brief | Requirements created; visual extraction pending |
+| v0.2 | Visual baseline extracted | Accepted hero appearance and design invariants transcribed; turnaround artwork and numeric palette remain pending |
 
-Character-specific performance must follow the narrative profile, while all model geometry and appearance remain anchored to the approved reference.
-
-## 6. Continuity checklist
-
-- [ ] Matches the accepted reference board.
-- [ ] Front, side, back and three-quarter views describe one consistent model.
-- [ ] Proportions and silhouette remain unchanged across views.
-- [ ] Palette values are recorded and approved.
-- [ ] Materials and surface details are recorded and approved.
-- [ ] Relative scale is checked against the full five-character lineup.
-- [ ] Expressions preserve the character's identity.
-- [ ] Pose and rig tests preserve silhouette.
-- [ ] All production files carry this asset ID and a version.
-- [ ] Creative approval and technical validation are recorded separately.
-
-## 7. Version and approval record
-
-| Version | State | Change | Approval |
-|---|---|---|---|
-| v0.1 | Brief only | Created model-sheet requirements; no visual details invented | Pending |
-
-**Do not mark this model sheet APPROVED or PRODUCTION_READY until the accepted board has been used to complete it and the resulting sheet has been reviewed.**
+**Important:** The board is a hero lineup, not a complete orthographic sheet. Exact back anatomy, harness routing on hidden surfaces and numeric palette values still require controlled design completion and approval.
