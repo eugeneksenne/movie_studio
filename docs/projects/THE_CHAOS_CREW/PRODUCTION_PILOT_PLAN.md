@@ -28,7 +28,7 @@ Scene 1 is the preferred pilot because its nine-shot, approximately 70-second st
 - Building final production rigs or final environments.
 - Producing the entire 90-minute feature.
 - Publishing or distributing generated footage.
-- Installing unreviewed MCP servers or giving them unrestricted host access.
+- Installing unreviewed MCP servers or giving them unrestricted host access; using Flow MCP before the security and terms preflight passes.
 
 ## 3. Pilot shot selection
 
@@ -45,15 +45,15 @@ The selected test should have:
 ## 4. Test sequence
 
 1. **Preflight:** Verify current screenplay/storyboard revision, shot ID, asset references and rights/provenance.
-2. **Capability audit:** Confirm Google Flow account access, region availability, selected model, supported duration, output resolution, ingredients/frames support, credit quote and export path. Confirm the actual ArtCraft service and any MCP server separately.
-3. **Blockout:** Create a simple Blender layout/camera test using proxy geometry. No final modelling is required.
-4. **Reference preparation:** Prepare a consistent visual reference and prompt. Label exploratory images CONCEPT.
-5. **Approval gate:** If the selected test consumes credits or incurs any charge, present the exact request and maximum cost for explicit approval before submission.
-6. **Generation:** Generate only the approved test output. Record prompt, model, settings, job ID and cost.
-7. **Review:** Evaluate visual match, world continuity, camera, motion, artefacts, editability and whether the shot matches storyboard intent.
-8. **Editorial test:** Assemble the accepted test shot with a temporary slate or adjacent placeholder timing. Do not imply missing shots are complete.
-9. **Report:** Record actual time, credits/cost, quality, defects, revisions and recommendation.
-10. **Decision:** Executive producer decides whether to expand the pilot, change the tool mix or revise the shot.
+2. **Connector security preflight:** Review GTAI-1/flow-mcp source at a pinned commit, licence, dependency audit, download handling, output-path validation, localhost Chrome debugging exposure and Google terms. Resolve or mitigate the public issue findings before installation.\n3. **Capability audit:** Confirm Google Flow account access, region availability, selected model, supported duration, output resolution, ingredients/frames support, credit quote and export path. Confirm the actual ArtCraft service and any MCP server separately.
+4. **Local setup:** Only after security review, install on a supported local macOS/Windows 10/11 workstation with Node.js 22+ and Chrome. Use a dedicated Chrome profile and output folder. Keep the machine awake during jobs. Do not assume cloud or phone execution.\n5. **Blockout:** Create a simple Blender layout/camera test using proxy geometry. No final modelling is required.
+6. **Reference preparation:** Prepare a consistent visual reference and prompt. Label exploratory images CONCEPT.
+7. **Approval gate:** If the selected test consumes credits or incurs any charge, present the exact request and maximum cost for explicit approval before submission.
+8. **Generation:** Generate only the approved test output. Record prompt, model, settings, job ID and cost.
+9. **Review:** Evaluate visual match, world continuity, camera, motion, artefacts, editability and whether the shot matches storyboard intent.
+10. **Editorial test:** Assemble the accepted test shot with a temporary slate or adjacent placeholder timing. Do not imply missing shots are complete.
+11. **Report:** Record actual time, credits/cost, quality, defects, revisions and recommendation.
+12. **Decision:** Executive producer decides whether to expand the pilot, change the tool mix or revise the shot.
 
 ## 5. Acceptance criteria
 
