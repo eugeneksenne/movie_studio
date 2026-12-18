@@ -1,88 +1,78 @@
-# Luma — Technical Character Model Sheet Brief
+# Luma — Character Model Sheet Specification
 
 **Asset ID:** CHAR-LUMA  
-**Document status:** MODEL-SHEET BRIEF — VISUAL EXTRACTION PENDING  
+**Document status:** VISUAL BASELINE EXTRACTED — TECHNICAL VIEWS PENDING  
 **Character profile:** [Narrative character profile](../../../../CHARACTER_LUMA.md)  
-**Visual authority:** The accepted five-character reference board.  
-**Asset state:** APPROVED baseline only; technical model not yet approved or production-ready.
+**Visual authority:** *The Chaos Crew Character Lineup* — accepted reference board in the project Library.  
+**Asset state:** APPROVED visual direction; not yet a production-ready 3D model or final technical turnaround.
 
-## 1. Narrative identity
+## 1. Character identity
 
-Calm, mysterious guide with dry humour and deeper knowledge of Heartline. Arc: learns to trust friends with the truth.
+**Board title:** Luma — The Magical Guide  
+**Story role:** Calm, mysterious guide with dry humour and deeper knowledge of Heartline. Learns to trust the others with the truth.
 
-The narrative profile defines personality, dramatic function, relationships and performance. It does not override the accepted visual reference board.
+## 2. Locked appearance extracted from the accepted board
 
-## 2. Visual source-of-truth rule
+- **Species/read:** Tiny, luminous blue/turquoise magical sprite. Luma is the smallest, lightest and most ethereal member of the lineup.
+- **Silhouette:** Petite floating body with a large expressive head, small torso and delicate limbs. The silhouette is defined by the glowing body, delicate wing forms and fine antenna-like tendrils.
+- **Body/light:** Translucent-looking cyan/turquoise body with a bright inner glow and luminous edge highlights. Preserve a readable body core; do not render Luma as only a featureless light orb.
+- **Head and face:** Large sparkling eyes, small friendly mouth and expressive brows/eye shapes. The face must remain clearly readable through the glow.
+- **Antennae/tendrils:** Fine curved luminous tendrils extending from the head. Keep their delicate, curling character and avoid making them heavy horns or solid hair.
+- **Wings:** Two pairs of delicate translucent, butterfly-like wing forms are visible in the hero design. Preserve the paired, airy silhouette and their cyan/blue luminous edges. Exact articulation and wing attachment need a technical view.
+- **Palette direction:** Bright cyan and turquoise body, lighter icy-blue highlights, deeper blue edge accents and restrained violet/purple accents visible in the concept palette. Exact numeric values and emission levels remain pending.
+- **Material direction:** Semi-translucent magical surface with controlled emission; translucent wings with subtle gradients and edge glow. Avoid bloom so strong that facial features disappear.
+- **Pose/personality read:** Floating, open, joyful and welcoming. Movement should feel light and graceful, with dry-humour timing expressed through pauses and precise reactions.
 
-The accepted reference board was approved after all earlier visual designs were discarded. Extract the actual appearance from that board. Do not recreate the earlier proposed shorthand or infer visual features from the character's name, role or personality.
+## 3. Design invariants
 
-The exact board image and its detailed appearance are not currently available in the project files retrieved for this task. Consequently, the fields below are deliberately marked pending rather than guessed. Attach or locate the accepted board before completing visual specifications.
+1. Preserve the tiny luminous cyan/turquoise sprite identity.
+2. Preserve the large readable eyes and small expressive face.
+3. Keep the delicate curved antennae/tendrils.
+4. Preserve the paired translucent wing silhouette; do not remove wings or turn them into a solid cape.
+5. Keep the body readable against both bright and dark backgrounds; glow must not erase shape.
+6. Do not add clothing, heavy armour or mechanical accessories not present in the accepted hero design.
+7. Effects may vary in intensity by scene, but the underlying body colour, wing form and face must remain recognisable.
 
-## 3. Required visual model sheet
+## 4. Model-sheet deliverables
 
-| View / deliverable | Required content | Status |
+| Deliverable | Required specification | Status |
 |---|---|---|
-| Hero view | Approved neutral three-quarter view | Pending board extraction |
-| Front | Exact front silhouette, anatomy and proportions | Pending |
-| Side | Exact profile and depth relationships | Pending |
-| Back | Rear anatomy, markings and construction | Pending |
-| Opposite three-quarter | Confirm form consistency | Pending |
-| Expression sheet | Neutral, joy, worry, anger, surprise, sadness, determination and comedy extremes | Pending |
-| Mouth shapes | Dialogue phonemes and closed/rest shapes, if applicable | Pending |
-| Pose sheet | Neutral, signature pose, locomotion extremes and emotional acting poses | Pending |
-| Scale chart | Relative height/volume against all four other principal characters | Pending |
-| Palette sheet | Named swatches with approved HEX/RGB/linear values | Pending |
-| Material sheet | Surface response, roughness, sheen, translucency and texture treatment | Pending |
-| Construction notes | Anatomy, joints, deformation zones and silhouette invariants | Pending |
+| Hero three-quarter | Match accepted board's luminous sprite | Visual baseline extracted |
+| Front / side / back | Resolve body volume, wing pairs, attachment points and tendril roots | To draw and approve |
+| Opposite three-quarter | Verify wing layering and glow consistency | To draw |
+| Expression sheet | Neutral, serene, amused, knowing, worried, startled, determined, sad, delighted | To draw |
+| Mouth shapes | Small readable phoneme set; retain face legibility at small scale | To draw |
+| Pose sheet | Hover, drift, quick dart, gentle landing/hover-stop, guiding gesture, protective glow | To draw |
+| Scale chart | Show Luma's small physical size beside all four companions | To establish |
+| Palette/material chart | Numeric body/wing colours, emission and transparency ranges | To approve |
+| Construction sheet | Sprite body, wing rig, tendril controls, emission layers and compositing limits | To document |
 
-## 4. Locked visual attributes to transcribe
+## 5. Rig and animation notes
 
-Do not fill these until verified against the accepted board:
+- Wings need paired articulation and subtle flutter; avoid chaotic motion that competes with dialogue.
+- Tendrils require delicate secondary motion and must remain individually readable.
+- Hovering should use controlled drift and easing, not constant random bobbing.
+- Emission and bloom must be exposure-safe; retain eye, mouth and silhouette detail.
+- Prepare separate controls for body glow, wing translucency and edge light.
+- Ensure Luma remains visible and readable over bright sky, foliage, crystal light and dark interiors.
 
-- Overall silhouette and distinctive outline.
-- Head/body ratio and exact proportions.
-- Limb count, placement, length, joints and construction.
-- Eyes, pupils, mouth, facial layout and expression range.
-- Appendages, ears, horns, tails, wings or other features only if visible on the board.
-- Primary, secondary and accent colours.
-- Surface type, material, texture and finish.
-- Distinctive markings, patterns and asymmetries.
-- Relative scale and volume compared with the ensemble.
-- Any accessories or costume elements shown.
-- Details visible only from front, side or rear views (these require approved design interpretation, not invention).
+## 6. Continuity / approval checklist
 
-## 5. Animation and rigging preparation
+- [ ] Hero model matches the accepted board.
+- [ ] Body remains cyan/turquoise and recognisably translucent/luminous.
+- [ ] Face stays readable at intended shot sizes.
+- [ ] Wing count, pairing, shape and attachment are consistent.
+- [ ] Antennae/tendrils preserve their curved silhouette.
+- [ ] Glow does not bloom away the silhouette or facial detail.
+- [ ] Front, side, back and three-quarter views describe one model.
+- [ ] Numeric palette, transparency and emission values are approved.
+- [ ] Creative approval is separate from rig/technical validation.
 
-After visual extraction and approval, document:
+## 7. Version record
 
-- Neutral rest pose and centre of gravity.
-- Locomotion cycle requirements and contact points.
-- Facial control requirements and eye direction.
-- Deformation limits and silhouette-preservation rules.
-- Secondary motion and follow-through.
-- Comedy-specific physical performance without changing model proportions.
-- Contact, interaction and scale constraints when paired with other characters.
-- Required rig tests and approved export formats.
+| Version | State | Change |
+|---|---|---|
+| v0.1 | Brief | Requirements created; visual extraction pending |
+| v0.2 | Visual baseline extracted | Accepted hero appearance and design invariants transcribed; turnaround artwork and numeric palette remain pending |
 
-Character-specific performance must follow the narrative profile, while all model geometry and appearance remain anchored to the approved reference.
-
-## 6. Continuity checklist
-
-- [ ] Matches the accepted reference board.
-- [ ] Front, side, back and three-quarter views describe one consistent model.
-- [ ] Proportions and silhouette remain unchanged across views.
-- [ ] Palette values are recorded and approved.
-- [ ] Materials and surface details are recorded and approved.
-- [ ] Relative scale is checked against the full five-character lineup.
-- [ ] Expressions preserve the character's identity.
-- [ ] Pose and rig tests preserve silhouette.
-- [ ] All production files carry this asset ID and a version.
-- [ ] Creative approval and technical validation are recorded separately.
-
-## 7. Version and approval record
-
-| Version | State | Change | Approval |
-|---|---|---|---|
-| v0.1 | Brief only | Created model-sheet requirements; no visual details invented | Pending |
-
-**Do not mark this model sheet APPROVED or PRODUCTION_READY until the accepted board has been used to complete it and the resulting sheet has been reviewed.**
+**Important:** The promotional board does not fully expose wing anatomy or rear construction. Those details must be resolved in a turnaround and reviewed; do not claim a final production rig from the hero image alone.
