@@ -10,26 +10,49 @@
 
 ---
 
-### SCENE 1 — WONDERWILD AWAKENS
+### SCENE 1 — WELCOME TO WONDERWILD
 
 **EXT. WONDERWILD — MORNING**
 
-A vast magical world stretches beneath a golden sunrise.
+Darkness.
 
-Floating islands drift between enormous waterfalls suspended in the sky. Glowing birds fly through clouds. Giant flowers open their petals as tiny magical creatures hurry to work.
+A soft wind moves through the silence.
 
-Far in the distance, enormous crystal towers rise above the landscape. Their light travels through glowing streams in the sky — the HEARTLINE.
+Slowly, a sea of enormous clouds appears, illuminated by the first golden light of morning.
 
-Everything feels alive.
+The camera glides forward.
 
-A cheerful musical theme begins.
+A breathtaking world emerges beyond the clouds: floating islands, enormous waterfalls suspended in the sky, lush forests and distant mountains.
 
-**NARRATOR (V.O.)**  
-In a world where mountains could move, trees could talk, and absolutely anything was possible... somebody had to make sure the deliveries arrived on time.
+Tiny flying creatures cross the sunlight. Giant flowers open their petals. Water spills from one floating island and disappears into the clouds below.
 
-A tiny flying vehicle races across the screen.
+Wonderwild is alive.
 
-It immediately crashes into a cloud.
+Far in the distance, enormous ancient crystal towers rise above the landscape. Glowing energy travels through their cores and streams between them — the HEARTLINE.
+
+A beautiful crystalline hum resonates across the world.
+
+For a moment, everything seems perfect.
+
+Then one tower flickers.
+
+Its energy flow stutters, briefly dimming before returning.
+
+The camera moves towards an enchanted forest. A river suddenly reverses direction, flowing upstream. A small creature watches, confused.
+
+Farther away, a floating island slowly drifts from its usual position. Trees sway. A flock of flying creatures scatters.
+
+The camera glides towards a populated settlement. Vendors arrange magical fruit, small transport craft pass between buildings and creatures begin their morning routines. Life continues, even as the world quietly struggles.
+
+The camera approaches a delivery station on the edge of the settlement.
+
+A hand-painted sign comes into view:
+
+**CLOUDHAVEN EXPRESS — WE DELIVER ALMOST ANYTHING!**
+
+A mechanical clatter interrupts the peaceful morning.
+
+The music shifts into a playful rhythm.
 
 **CUT TO:**
 
