@@ -34,7 +34,8 @@ This register is the index of canonical visual assets. Add one entry per asset a
 | Asset ID | Name | State | Notes |
 |---|---|---|---|
 | ENV-WONDERWILD | Wonderwild world | CONCEPT | World overview and geography package pending |
-| ENV-CLOUDHAVEN | Cloudhaven | CONCEPT | Episode 1 location package pending |
+| ENV-CLOUDHAVEN | Cloudhaven | CONCEPT | Floating town; detailed geography and visual design pending |
+| [ENV-CLOUDHAVEN-EXPRESS](environments/cloudhaven/ENVIRONMENT_BRIEF.md) | Cloudhaven Express exterior | CONCEPT | Episode 1 opening location; brief and Flow prompt prepared; generated design and spatial layout pending |
 | ENV-WHISPERING-WOODS | Whispering Woods | CONCEPT | Environment package pending |
 | ENV-CRYSTALDEEP | Crystaldeep | CONCEPT | Environment package pending |
 | ENV-GREAT-MOUNTAIN | Great Mountain | CONCEPT | Bramble's home; package pending |
