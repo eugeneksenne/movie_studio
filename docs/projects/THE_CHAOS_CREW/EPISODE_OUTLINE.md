@@ -19,7 +19,7 @@ Episode allocations are planning estimates only. Final runtimes must be establis
 
 ## Complete feature scene architecture
 
-The comprehensive 50-scene feature breakdown, with scene objectives, locations, story beats, continuity hand-offs, character arc checkpoints and an 8-chapter runtime allocation, is documented in [FEATURE_SCENE_BREAKDOWN.md](FEATURE_SCENE_BREAKDOWN.md). This is the controlling scene architecture for the next full screenplay drafting pass. It does not yet replace fully scripted dialogue or timed screenplay pages.
+The comprehensive 50-scene feature breakdown is documented in [FEATURE_SCENE_BREAKDOWN.md](FEATURE_SCENE_BREAKDOWN.md). Dialogue/action screenplay drafts now exist for Chapter 1 ([SCREENPLAY_EPISODE_01.md](SCREENPLAY_EPISODE_01.md)) and Chapters 2–8 ([SCREENPLAY_CHAPTERS_02_08.md](SCREENPLAY_CHAPTERS_02_08.md)). The feature continuity and pacing review is [SCREENPLAY_CONTINUITY_REVIEW.md](SCREENPLAY_CONTINUITY_REVIEW.md). These are development drafts, not locked or verified as 90 minutes; timed read-through and animatic validation remain outstanding.
 
 ## Episode 1 — The Package Nobody Should Open
 Introduce Wonderwild, Cloudhaven and the comic dynamic among Bobo, Zig, Momo and Luma. The crew receives a sealed package with the instruction “Deliver to the Heart of Wonderwild. Do not open.” They open it, awakening the Heartline Crystal and sending a signal across the world. Vexor notices. Luma hints that the Sky Dragons were hiding from something.
