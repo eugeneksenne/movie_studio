@@ -8,16 +8,19 @@
 | Item | Status | Notes |
 |---|---|---|
 | Creative premise and treatment | Approved | Executive producer approved merged story treatment |
-| Feature format | Approved direction | One continuous feature in eight connected chapters |
+| Feature format | Approved | One continuous feature presented in eight connected episodes/chapters |
 | Target runtime | Planning target | Approximately 90 minutes; not verified |
-| Eight-chapter structure | Approved direction | Detailed beats continue through screenplay work |
-| Main cast narrative direction | Approved direction | Bobo, Zig, Momo, Luma; Bramble joins in Chapter 5 |
+| Eight-episode structure | Approved direction | Episode allocations total approximately 90 minutes |
+| Main cast narrative direction | Approved direction | Bobo, Zig, Momo, Luma; Bramble joins in Episode 5 |
+| Character reference board | Accepted baseline | Current five-hero visual reference board accepted; detailed production model sheets and turnarounds remain to be developed |
 | World and magic rules | Treatment baseline | Details continue to be developed |
-| Screenplay Chapter 1 | First draft | Not timed, reviewed or locked |
-| Screenplay Chapters 2–8 | Not drafted | Continue sequentially |
+| Episode 1 screenplay | First draft | Not timed, reviewed or locked |
+| Episode 1 Scene 1 storyboard | Developed draft | Nine-shot, approximately 70-second opening; no narrator; not locked |
+| Episode 1 Scenes 2 onward | In development | Continue in sequence with continuity from Scene 1 |
+| Episodes 2–8 | Not drafted | Continue after Episode 1, preserving one continuous feature narrative |
 | Complete screenplay | Not complete | Must be reviewed as one continuous feature |
-| Character visual designs | Not approved | Separate visual development and approval required |
-| Asset breakdown and prompts | Not started | Requires locked screenplay and approved designs |
+| Detailed character model sheets | Not complete | Build from accepted reference board; require approval |
+| Asset breakdown and generation prompts | Not started | Requires screenplay and detailed visual approvals |
 | Provider/model capability check | Not recorded for this project | Verify connected providers and exact model IDs |
 | Production budget | Not approved | Required before chargeable generation |
 | Image/video/audio generation | Not authorised | No generation approval granted |
@@ -25,8 +28,10 @@
 
 ## Approval record
 1. Story treatment: user explicitly approved the THE CHAOS CREW story treatment and authorised screenplay development.
-2. Feature runtime: user accepted approximately 90 minutes across eight connected chapters.
-3. Chapter 1 screenplay: first draft recorded as v0.1. No explicit screenplay-lock approval has been given.
+2. Feature format: user confirmed the story is one full movie separated into connected episodes.
+3. Character reference board: user accepted the displayed five-character reference board as the visual baseline. This is not a substitute for detailed production model sheets.
+4. Episode 1 Scene 1: the opening storyboard direction has been developed for review. It is not yet locked.
+5. Episode 1 screenplay: first draft recorded as v0.1. No explicit screenplay-lock approval has been given.
 
 ## Active constraints
 - Human executive producer retains final creative authority.
@@ -34,18 +39,20 @@
 - No credentials, secrets, generated media, private scripts or licensed model files in Git.
 - Do not claim any provider, model, ArtCraft integration or generation capability is operational without verification.
 - No chargeable generation without a separate, exact batch approval.
-- No publishing without explicit final approval.
+- No publishing without explicit approval.
 - Maintain original character and world designs; do not copy referenced studios, films or franchises.
+- Keep THE CHAOS CREW entirely separate from FOMO/Findlyts branding and terminology.
 
 ## Next actions
-1. Continue Chapter 2 immediately after Chapter 1's crystal awakening.
-2. Draft Chapters 3–8 in order, preserving story and character continuity.
-3. Perform a feature-wide pass for plot logic, setup/payoff, character arcs, humour variety, scene transitions and world/magic consistency.
-4. Time the full screenplay and revise to the approximately 90-minute target.
-5. Present the complete screenplay for executive-producer review and explicit lock approval.
-6. Only after screenplay approval, proceed to asset breakdown and visual development gates.
+1. Develop Episode 1 Scene 2 as a direct continuation of Scene 1's approach to Cloudhaven Express.
+2. Continue scene-by-scene through Episode 1, preserving screen geography, time, character positions, props and cause-and-effect.
+3. Draft Episodes 2–8 as connected sections of the same feature.
+4. Perform a feature-wide pass for plot logic, setup/payoff, character arcs, humour variety, scene transitions and world/magic consistency.
+5. Time the full screenplay and revise to the approximately 90-minute target.
+6. Develop detailed character model sheets from the accepted visual reference board.
+7. Present the complete screenplay and production model sheets for the appropriate executive-producer approval gates.
 
-**Current lifecycle phase:** Screenplay development  
-**Current gate:** Screenplay drafting and review  
-**Next human decision:** Review the completed screenplay before it is locked  
+**Current lifecycle phase:** Feature screenplay and scene development  
+**Current gate:** Episode 1 scene-by-scene development  
+**Next human decision:** Review and approve scenes as they are developed  
 **Production generation:** Blocked pending later approvals
