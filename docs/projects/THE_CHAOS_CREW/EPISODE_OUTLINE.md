@@ -17,6 +17,10 @@ Episode allocations are planning estimates only. Final runtimes must be establis
 | 7 | The Great Heartline Disaster | 12 min | Vexor acts; world faces collapse; crew's convictions are tested |
 | 8 | The Most Unlikely Heroes | 11 min | Enact new solution; resolve central conflict and complete crew arc |
 
+## Complete feature scene architecture
+
+The comprehensive 50-scene feature breakdown, with scene objectives, locations, story beats, continuity hand-offs, character arc checkpoints and an 8-chapter runtime allocation, is documented in [FEATURE_SCENE_BREAKDOWN.md](FEATURE_SCENE_BREAKDOWN.md). This is the controlling scene architecture for the next full screenplay drafting pass. It does not yet replace fully scripted dialogue or timed screenplay pages.
+
 ## Episode 1 — The Package Nobody Should Open
 Introduce Wonderwild, Cloudhaven and the comic dynamic among Bobo, Zig, Momo and Luma. The crew receives a sealed package with the instruction “Deliver to the Heart of Wonderwild. Do not open.” They open it, awakening the Heartline Crystal and sending a signal across the world. Vexor notices. Luma hints that the Sky Dragons were hiding from something.
 
