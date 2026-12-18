@@ -23,8 +23,8 @@
 | Episode 1 screenplay | First draft | Not timed, reviewed or locked |
 | Episode 1 Scene 1 storyboard | Developed draft | Nine-shot, approximately 70-second opening; no narrator; not locked |
 | Episode 1 Scenes 2 onward | In development | Continue in sequence with continuity from Scene 1 |
-| Episodes 2–8 | Not drafted | Continue after Episode 1, preserving one continuous feature narrative |
-| Complete screenplay | Not complete | Must be reviewed as one continuous feature |
+| Episodes 2–8 | Scene architecture drafted | 42 scenes across Chapters 2–8 are mapped in FEATURE_SCENE_BREAKDOWN.md; full screenplay dialogue/pages remain to be written |
+| Complete feature scene breakdown | Draft v1.0 created | 50 scenes across eight chapters, with scene targets, story beats, transitions and character arc checkpoints; awaiting creative review |\n| Complete screenplay | Not complete | Episode 1 remains the only existing full screenplay draft; Chapters 2–8 still require full dialogue/action screenplay drafting, then a feature-wide pass and timing |
 | Environment and prop design packages | Not complete | Tracked in assets/ASSET_REGISTER.md |
 | Production asset files | Not started | Folder structure and asset standards exist; production artwork/models not yet created |
 | Provider/model capability check | Architecture documented; verification pending | Google Flow, ArtCraft, Blender/MCP and editorial tool capabilities, access and exact versions must be verified before use |
