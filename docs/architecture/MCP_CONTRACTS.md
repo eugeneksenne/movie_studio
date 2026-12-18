@@ -4,13 +4,15 @@
 
 ## 1. Contract principles
 
-- MCP tools are capability interfaces, not an excuse to expose unrestricted shell or filesystem access.
+- MCP tools are capability interfaces, not unrestricted shell or filesystem access.
 - Tool names and schemas are versioned and documented.
-- Every mutating tool validates project ownership, permissions, state, and budget.
-- Long-running generation returns a job ID and status; it does not block indefinitely.
+- Every mutating tool validates project ownership, permissions, workflow state, approval, and budget.
+- Long-running generation returns a stable studio job ID; it does not block indefinitely.
 - Results include stable studio IDs and verified asset references.
 - Errors are structured and actionable.
 - Tool implementations must not claim unsupported ArtCraft or provider capabilities.
+- Chargeable operations require a valid approval scoped to the exact request/batch.
+- Provider IDs are external references; Studio Core IDs remain authoritative.
 
 ## 2. Studio Core MCP
 
@@ -18,20 +20,18 @@ Initial proposed tools:
 
 | Tool | Purpose |
 |---|---|
-| `create_project` | Create a film or series project |
-| `get_project` | Retrieve project and production profile |
-| `update_project` | Update permitted project metadata |
+| `create_project` / `get_project` / `update_project` | Project configuration and state |
 | `create_episode` | Add a series episode |
-| `create_scene` | Register a screenplay scene |
-| `create_shot` | Register a shot specification |
-| `get_production_status` | Read progress and blockers |
-| `submit_for_approval` | Create an approval request |
-| `record_approval` | Record an authorised human decision |
-| `get_project_budget` | Read budget, commitments, and actuals |
-| `register_asset` | Register a verified media or document asset |
-| `get_asset` | Retrieve asset metadata and lineage |
+| `create_scene` / `create_shot` | Register scene and shot specifications |
+| `get_production_status` | Read progress, approvals, jobs, and blockers |
+| `submit_for_approval` / `record_approval` | Human approval workflow |
+| `get_project_budget` / `reserve_budget` / `reconcile_cost` | Budget and usage ledger |
+| `register_asset` / `get_asset` / `create_asset_version` | Verified assets and lineage |
+| `lock_version` / `unlock_version` | Version approval and controlled revision |
+| `append_audit_event` | Auditable state changes |
+| `reconcile_project_workspace` | Compare manifest/log/files with authoritative state |
 
-## 3. Character MCP
+## 3. Character and continuity MCP
 
 - `create_character`
 - `get_character_bible`
@@ -39,11 +39,14 @@ Initial proposed tools:
 - `register_character_reference`
 - `register_character_voice`
 - `validate_character_reference`
+- `get_asset_dependencies`
+- `run_continuity_check`
 
-Character versions are immutable after approval. Updates create a new version and require review if they change identity-defining attributes.
+Approved versions are immutable. Updates create new versions and trigger dependency-impact review where identity or continuity is affected.
 
 ## 4. ArtCraft Adapter MCP
 
+Proposed capabilities:
 - `get_capabilities`
 - `inspect_installation`
 - `open_project`
@@ -54,26 +57,27 @@ Character versions are immutable after approval. Updates create a new version an
 - `export_asset`
 - `verify_export`
 
-These names describe intended studio capabilities, not confirmed ArtCraft-native API calls. The adapter must map only verified functions from the installed ArtCraft release. Unsupported capabilities must return an explicit unsupported-capability error.
+These names describe intended studio capabilities, not confirmed ArtCraft-native API calls. The adapter maps only verified functions from the installed ArtCraft release. Unsupported capabilities return an explicit unsupported-capability error.
 
 ## 5. Provider MCP adapters
 
-Common image, video, voice, and audio operations:
-- `list_capabilities`
-- `estimate_generation`
-- `submit_generation`
-- `get_generation_status`
-- `cancel_generation`, if supported
-- `retrieve_result`
-- `validate_result`
+Common provider-neutral operations:
+- `list_capabilities` — exact model IDs, versions, modalities, limits, reference support, audio, formats, and constraints.
+- `estimate_generation` — estimated cost and expected output constraints.
+- `submit_generation` — create one approved generation attempt.
+- `get_generation_status` — normalised and raw provider status.
+- `cancel_generation` — only where supported.
+- `retrieve_result` — retrieve provider outputs.
+- `validate_result` — verify media and metadata.
 
-Provider-specific parameters belong inside adapter-specific schemas. The Studio Core should use provider-neutral shot and asset records.
+Provider-specific settings belong inside adapter-specific schemas. Studio Core uses provider-neutral project, shot, job, and asset records.
 
 ## 6. Post-production MCP
 
 - `inspect_media`
 - `create_timeline`
 - `assemble_scene`
+- `assemble_sequence`
 - `mix_dialogue`
 - `mix_audio`
 - `generate_subtitles`
@@ -81,13 +85,13 @@ Provider-specific parameters belong inside adapter-specific schemas. The Studio 
 - `render_master`
 - `validate_master`
 
-All operations must record tool version, input asset IDs, output asset IDs, and relevant technical settings.
+Record tool version, input asset IDs, output asset IDs, and technical settings for every operation.
 
-## 7. Common job lifecycle
+## 7. Common generation job lifecycle
 
-`queued -> running -> succeeded | failed | cancelled | timed_out`
+`draft -> awaiting_approval -> queued -> running -> succeeded | failed | cancelled | timed_out`
 
-A job can be marked succeeded only after its output is retrieved and verified. Retries create separate job attempts. Provider request IDs are stored as external references, not used as studio primary keys.
+A job is succeeded only after output retrieval and verification. Retries create separate attempts. Pending/running or ambiguous submissions must never be duplicated. Polling cadence follows provider guidance and rate limits rather than a universal fixed interval.
 
 ## 8. Common error categories
 
@@ -96,14 +100,17 @@ A job can be marked succeeded only after its output is retrieved and verified. R
 - `PERMISSION_DENIED`
 - `INVALID_STATE`
 - `BUDGET_EXCEEDED`
+- `APPROVAL_REQUIRED`
 - `CAPABILITY_UNAVAILABLE`
 - `PROVIDER_UNAVAILABLE`
 - `RATE_LIMITED`
 - `GENERATION_FAILED`
 - `ASSET_VERIFICATION_FAILED`
-- `APPROVAL_REQUIRED`
+- `JOB_STATE_AMBIGUOUS`
 - `INTERNAL_ERROR`
 
-## 9. Versioning
+## 9. Idempotency, audit, and versioning
 
-Breaking tool changes require a new contract version. Tool descriptions must state side effects, required approvals, idempotency behaviour, timeout behaviour, and whether an operation can incur a charge.
+Every mutating call declares side effects, approval requirements, idempotency behaviour, timeout behaviour, and possible charges. Use idempotency keys where provider semantics support them. An ambiguous submission must be reconciled before retry. Every attempt records actor, approval, provider/model, prompt version, settings, reference versions, timestamps, status transitions, costs, outputs, and failure information. Secrets and unnecessary personal data must be excluded.
+
+Breaking tool changes require a new contract version. These contracts are proposals until implemented and tested.
