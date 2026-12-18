@@ -24,11 +24,15 @@
 | Episode 1 Scene 1 storyboard | Developed draft | Nine-shot, approximately 70-second opening; no narrator; not locked |
 | Episode 1 Scenes 2 onward | In development | Continue in sequence with continuity from Scene 1 |
 | Chapters 2–8 screenplay | Dialogue/action draft v0.1 | 42 scenes scripted in SCREENPLAY_CHAPTERS_02_08.md; requires expansion, read-through and timing |
-| Complete feature scene breakdown | Draft v1.0 created | 50 scenes across eight chapters, with scene targets, story beats, transitions and character arc checkpoints; awaiting creative review |\n| Complete screenplay | Not complete | Episode 1 remains the only existing full screenplay draft; Chapters 2–8 still require full dialogue/action screenplay drafting, then a feature-wide pass and timing |
+| Complete feature scene breakdown | Draft v1.0 created | 50 scenes across eight chapters, with scene targets, story beats, transitions and character arc checkpoints; awaiting creative review |
+| Complete screenplay | Not complete | Episode 1 remains the only existing full screenplay draft; Chapters 2–8 still require full dialogue/action screenplay drafting, then a feature-wide pass and timing |
 | Environment and prop design packages | Not complete | Tracked in assets/ASSET_REGISTER.md |
 | Production asset files | Not started | Folder structure and asset standards exist; production artwork/models not yet created |
 | Provider/model capability check | Architecture documented; verification pending | Google Flow, ArtCraft, Blender/MCP and editorial tool capabilities, access and exact versions must be verified before use |
-| Production architecture | Documented v1.1 | WorkBuddy orchestration; ArtCraft visual development; Google Flow + GTAI-1/flow-mcp candidate connector; Blender/MCP controlled 3D; FilmCraft/FFmpeg editorial. Integrations are not claimed operational. |\n| Google Flow MCP | Selected candidate; security review pending | GTAI-1/flow-mcp; local browser automation; inspect public security findings and Google terms before installation |\n| Production pilot | Planned, not executed | Scene 1 establishing shot; connector preflight, exact storyboard shot ID and capability check required |\n| Production budget | Not approved | Required before chargeable generation |
+| Production architecture | Documented v1.1 | WorkBuddy orchestration; ArtCraft visual development; Google Flow + GTAI-1/flow-mcp candidate connector; Blender/MCP controlled 3D; FilmCraft/FFmpeg editorial. Integrations are not claimed operational. |
+| Google Flow MCP | Selected candidate; security review pending | GTAI-1/flow-mcp; local browser automation; inspect public security findings and Google terms before installation |
+| Production pilot | Planned, not executed | Scene 1 establishing shot; connector preflight, exact storyboard shot ID and capability check required |
+| Production budget | Not approved | Required before chargeable generation |
 | Image/video/audio generation | Not authorised | No paid production generation approval granted |
 | Final cut / publishing | Not authorised | Requires later explicit approval |
 
