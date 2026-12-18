@@ -1,5 +1,5 @@
 # THE CHAOS CREW
-## Chapter 1: The Package Nobody Should Open
+## Episode 1: The Package Nobody Should Open
 ### Screenplay — First Draft
 
 **Target allocation:** 11 minutes (not yet timed or verified)  
