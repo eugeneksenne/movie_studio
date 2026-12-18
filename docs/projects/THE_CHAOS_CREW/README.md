@@ -29,6 +29,8 @@
 - [SCREENPLAY_EPISODE_01.md](SCREENPLAY_EPISODE_01.md) — Episode 1 screenplay draft.
 - [EPISODE_01_SCENE_01_STORYBOARD.md](EPISODE_01_SCENE_01_STORYBOARD.md) — Scene 1 visual and sound storyboard breakdown.
 - [PRODUCTION_STATUS.md](PRODUCTION_STATUS.md) — current gate and next actions.
+- [PRODUCTION_ARCHITECTURE.md](PRODUCTION_ARCHITECTURE.md) — coordinated ArtCraft, Google Flow, Blender/MCP and editorial production architecture.
+- [PRODUCTION_PILOT_PLAN.md](PRODUCTION_PILOT_PLAN.md) — controlled Scene 1 pilot scope, acceptance criteria and approval boundaries.
 - [assets/README.md](assets/README.md) — canonical visual asset library.
 - [assets/ASSET_PIPELINE.md](assets/ASSET_PIPELINE.md) — asset lifecycle, continuity and approval workflow.
 - [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) — asset IDs, states and production-package tracking.
@@ -37,7 +39,7 @@
 The eight episodes are connected sections of one feature film, not standalone films. Character arcs, relationships, geography, props, injuries, discoveries, time of day, and cause-and-effect must carry across episode boundaries. Each episode has a local dramatic progression while advancing the central Heartline story. Episode endings must lead naturally into the next episode; the final episode resolves the feature's central conflict.
 
 ## Asset authority
-The `assets/` directory is the canonical visual-asset library. Its approved references and registered versions govern visual continuity across storyboards, prompts, shots, episodes and future franchise productions. The accepted character reference board is the current baseline; detailed production model sheets are still pending. Git stores lightweight references and documentation; heavy production media belongs in dedicated storage and is tracked by asset ID and version. Creating the asset library does not authorise paid generation or publishing.
+The `assets/` directory is the canonical visual-asset library. Its approved references and registered versions govern visual continuity across storyboards, prompts, shots, episodes and future franchise productions. The accepted character reference board is the current baseline; detailed production model sheets are still pending. Git stores lightweight references and documentation; heavy production media belongs in dedicated storage and is tracked by asset ID and version. Creating the asset library does not authorise paid generation or publishing. The tool hand-offs and technical approval gates are defined in [PRODUCTION_ARCHITECTURE.md](PRODUCTION_ARCHITECTURE.md).
 
 ## Status discipline
 The story treatment is approved. The character reference board is accepted as the current visual baseline, not as a substitute for detailed production model sheets. This does not lock the complete screenplay, final dialogue, shot list, production budget, generation settings or generated assets. Episode 1 remains a first draft and is not screenplay-locked. No image/video/audio generation or publishing is authorised.
