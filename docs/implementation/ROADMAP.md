@@ -8,19 +8,23 @@
 - [ ] Add contribution, environment, and local-development guidance.
 - [ ] Select database deployment for development.
 - [ ] Define initial asset storage layout and backup policy.
+- [x] Define provider-neutral gated production workflow and workspace standards.
 
 **Exit criteria:** A reproducible development environment and reviewed technical decisions.
 
 ## Phase 1 — Studio Core
+- [ ] Confirm implementation language/runtime and local WorkBuddy integration conventions.
 - [ ] Implement project configuration and domain models.
 - [ ] Implement PostgreSQL migrations.
-- [ ] Implement project, episode, scene, and shot lifecycle.
-- [ ] Implement asset registry and version metadata.
-- [ ] Implement approvals and audit log.
-- [ ] Implement budget reservations and usage ledger.
-- [ ] Expose Studio Core MCP with read/write permissions.
+- [ ] Implement project, season, episode, act, scene, and shot lifecycle.
+- [ ] Implement asset registry, immutable versions, and dependency graph.
+- [ ] Implement approvals, hard-gate transitions, and audit log.
+- [ ] Implement budget reservations, generation batch approvals, and usage ledger.
+- [ ] Implement project manifest and task-log reconciliation.
+- [ ] Implement pause/resume and recovery state.
+- [ ] Expose Studio Core MCP with scoped read/write permissions.
 
-**Exit criteria:** Create a project, screenplay scene, shot, approval, and asset record through MCP; validate permissions and state transitions.
+**Exit criteria:** Create a project, screenplay scene, shot, locked asset version, approval, budget reservation, job record, and audit event through MCP; validate permissions, hard gates, idempotency, and state transitions.
 
 ## Phase 2 — ArtCraft assessment and adapter
 - [ ] Pin the ArtCraft repository version/commit to evaluate.
@@ -36,27 +40,31 @@
 ## Phase 3 — Creative agents
 - [ ] Implement Writer and Story Editor role instructions.
 - [ ] Implement Director orchestration and screenplay breakdown.
-- [ ] Implement Character and Art Director workflows.
-- [ ] Add screenplay and bible templates.
-- [ ] Add human approval gates.
+- [ ] Implement Character and Production Designer workflows.
+- [ ] Implement Cinematographer, Animation Director, Sound Director, and Editor role instructions.
+- [ ] Add screenplay, beat-sheet, design-sheet, scene, and shot templates.
+- [ ] Enforce human approval gates through Studio Core.
 
-**Exit criteria:** Approved concept to locked screenplay, character bible, and shot list.
+**Exit criteria:** Approved concept to locked screenplay, visual bible, and shot-level production plan.
 
 ## Phase 4 — Generation pipeline
-- [ ] Define provider-neutral image/video job schemas.
+- [ ] Define provider-neutral image/video/voice/audio job schemas.
+- [ ] Implement capability and model discovery with versioned snapshots.
 - [ ] Implement one image provider adapter.
 - [ ] Implement one video provider adapter.
-- [ ] Add asynchronous status, retry, cancellation, and cost tracking.
-- [ ] Implement take registration and comparison.
-- [ ] Add reference-asset retrieval and continuity review.
+- [ ] Add batch approvals, budget reservations, asynchronous status, retry, cancellation, and cost reconciliation.
+- [ ] Implement prompt versioning, task logging, and verified downloads.
+- [ ] Implement take registration, comparison, and active-take selection.
+- [ ] Add reference-asset mapping and continuity review.
 
-**Exit criteria:** A single approved shot can produce multiple traceable takes, with one selected take and no overwritten history.
+**Exit criteria:** An approved shot can produce multiple traceable takes, with exact reference lineage, verified media, one selected take per cut, and no duplicated active jobs.
 
 ## Phase 5 — Animation, voice, and post-production
 - [ ] Implement Blender capability assessment and adapter.
 - [ ] Implement voice and audio adapters.
 - [ ] Implement FFmpeg media inspection and assembly.
-- [ ] Implement timeline and scene assembly.
+- [ ] Implement shot-to-scene and scene-to-sequence assembly.
+- [ ] Implement dialogue, ambience, effects, and music mix workflows.
 - [ ] Implement captions/subtitles.
 - [ ] Implement review render and master validation.
 
@@ -64,7 +72,7 @@
 
 ## Phase 6 — Quality and distribution
 - [ ] Implement automated technical QC.
-- [ ] Implement continuity review reports.
+- [ ] Implement continuity and dependency-impact reports.
 - [ ] Implement rights/provenance release checks.
 - [ ] Generate trailer, thumbnail, captions, and metadata package.
 - [ ] Implement final human approval and manual release checklist.
@@ -83,8 +91,8 @@
 
 ## Working rules
 
-- Work in small, reviewable commits.
+- Work in small, reviewable commits on the existing `main` branch.
 - Do not add CI workflows or deploy services without an explicit implementation decision.
 - Do not commit generated media, credentials, or provider model files.
 - Do not mark a phase complete until its exit criteria are demonstrated.
-- Preserve the main branch as the working branch unless the repository owner requests otherwise.
+- Preserve prior versions and takes; do not overwrite production history.
