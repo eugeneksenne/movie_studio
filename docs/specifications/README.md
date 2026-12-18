@@ -1,0 +1,31 @@
+# AI Movie Studio — Specification Index
+
+Status: Baseline implementation specification set. Implementation is not implied.
+
+| Specification | Scope |
+|---|---|
+| PRODUCT_REQUIREMENTS.md | Product scope, users, functional and non-functional requirements |
+| DOMAIN_MODEL.md | Entities, relationships, lifecycle, versioning and dependencies |
+| DATABASE_SPECIFICATION.md | PostgreSQL logical schema, integrity, indexes and migrations |
+| STUDIO_CORE_SPECIFICATION.md | Authoritative services, state transitions, idempotency and reconciliation |
+| APPROVAL_BUDGET_SPECIFICATION.md | Human gates, batch approval, reservations and usage ledger |
+| ASSET_STORAGE_SPECIFICATION.md | Asset registry, immutable files, verification, backup and portability |
+| PROVIDER_INTEGRATION_SPECIFICATION.md | Capability discovery, generation adapter, jobs and provider terms |
+| CREATIVE_TOOL_INTEGRATION.md | ArtCraft assessment and Blender integration |
+| AGENT_EXECUTION_SPECIFICATION.md | WorkBuddy delegation, roles, permissions and task envelopes |
+| WORKSPACE_UX_SPECIFICATION.md | Navigation, project workspace, review and approval UX |
+| SECURITY_PRIVACY_SPECIFICATION.md | Authentication, authorisation, secrets, file security and privacy |
+| OPERATIONS_SPECIFICATION.md | Environments, deployment, backup, restore and observability |
+| TESTING_ACCEPTANCE_SPECIFICATION.md | Test layers, invariants and phase acceptance |
+
+## Authority
+
+Studio Core PostgreSQL is authoritative for workflow, permissions, approvals, budgets and relationships. Registered immutable asset versions are authoritative for media lineage. Portable manifests and append-only task logs are recovery evidence, not competing databases. Provider and creative-tool state is external evidence.
+
+Conflicts must be surfaced and resolved; never silently choose the more permissive interpretation.
+
+## Decisions still requiring environment validation
+
+Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial providers/models, pinned ArtCraft revision, storage vendor, and UI technology remain open. No API, model ID, price, credential, or native tool capability may be invented.
+
+A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
