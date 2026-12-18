@@ -48,8 +48,21 @@ These formats share the same production engine. Their profiles configure story s
 - docs/architecture/ — system boundaries, agents, MCP contracts, security, WorkBuddy operating model.
 - docs/production/ — gated pipeline, workspace, generation jobs, continuity, workflow, quality standards.
 - docs/specifications/ — complete product and technical implementation specification index.
+- docs/projects/ — individual film/series development packages, approved creative direction, screenplays and project status.
 - docs/implementation/ — phased implementation plan and acceptance criteria.
 - agents/, mcp/, core/, database/, templates/, scripts/ — implementation areas to be populated in roadmap order.
+
+## Active creative projects
+
+### The Chaos Crew
+
+An original family fantasy-comedy feature film set in Wonderwild. The approved treatment follows four initially unqualified creature friends — Bobo, Zig, Momo and Luma — who receive a mysterious Heartline Crystal delivery. Bramble joins the crew in Episode 5. The story explores the failing Heartline, the disappearance of the Sky Dragons and Vexor's morally complicated attempt to shut the network down.
+
+- Format: one continuous feature film told through eight connected episodes, later assembled into one feature.
+- Target runtime: approximately 90 minutes.
+- Tone: family fantasy adventure with character-driven dialogue, slapstick, absurd comedy, teamwork and emotional warmth.
+- Current stage: approved story treatment; Episode 1 screenplay first draft started; screenplay not yet locked.
+- Project package: [docs/projects/THE_CHAOS_CREW](docs/projects/THE_CHAOS_CREW/README.md).
 
 ## Specification baseline
 
