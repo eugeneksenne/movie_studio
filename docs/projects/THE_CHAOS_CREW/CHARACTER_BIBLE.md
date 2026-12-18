@@ -1,62 +1,50 @@
 # THE CHAOS CREW — Character Bible
 
-**Status:** Narrative direction approved as part of treatment; visual designs and final voices pending approval.  
-**Version:** v0.1
+**Status:** Narrative direction approved; five-character reference board accepted as the current visual baseline. Detailed technical model sheets and final voice casting remain pending.
 
-This defines story function, personality and performance direction. It is not a final visual model sheet or voice casting approval.
+This file is the cast index and ensemble overview. Each principal character has a separate, comprehensive profile. The accepted visual reference board is authoritative for exact appearances; written profiles must not invent replacement designs.
 
-## BOBO — The accidental captain
-**Role:** Self-appointed leader and comic engine.  
-**Personality:** Confident, theatrical, optimistic, impulsive and sensitive to being underestimated.  
-**Strengths:** Inspires action, refuses to abandon friends, improvises under pressure.  
-**Flaws:** Confuses confidence with competence; makes grand plans before understanding the problem.  
-**Comedy:** Heroic speeches interrupted by practical disasters; confidently misreading situations; trying to look composed after failure.  
-**Arc:** Learns leadership is not being the loudest or always right. It means listening, accepting responsibility and trusting the crew.  
-**Performance:** Energetic, expressive, fast shifts from grandiosity to panic, sincere when friends are threatened.
+## Individual character files
 
-## ZIG — The sarcastic inventor
-**Role:** Technical problem-solver and verbal counterpoint to Bobo.  
-**Personality:** Clever, dry, analytical, impatient with nonsense and secretly proud of the crew.  
-**Strengths:** Engineering intuition, observation, creative problem-solving.  
-**Flaws:** Overconfidence in inventions; hides vulnerability behind sarcasm; overcomplicates simple solutions.  
-**Comedy:** Deadpan commentary, elaborate devices with unintended side effects, precise explanations during chaotic emergencies.  
-**Arc:** Learns not every problem can be engineered away and trusting people matters as much as trusting a machine.  
-**Performance:** Understated delivery, sharp timing and restrained reactions.
+- [CHARACTER_BOBO.md](./CHARACTER_BOBO.md) — Bobo, the accidental captain.
+- [CHARACTER_ZIG.md](./CHARACTER_ZIG.md) — Zig, the sarcastic inventor.
+- [CHARACTER_MOMO.md](./CHARACTER_MOMO.md) — Momo, the gentle powerhouse.
+- [CHARACTER_LUMA.md](./CHARACTER_LUMA.md) — Luma, the mysterious guide.
+- [CHARACTER_BRAMBLE.md](./CHARACTER_BRAMBLE.md) — Bramble, the gentle giant who joins in Episode 5.
 
-## MOMO — The gentle powerhouse
-**Role:** Physical-comedy centre and emotional warmth.  
-**Personality:** Kind, food-loving, curious, literal-minded and conflict-averse.  
-**Strengths:** Extraordinary strength, empathy, patience and loyalty.  
-**Flaws:** Clumsy, easily distracted and sometimes unaware of his size or strength.  
-**Comedy:** Accidental destruction while trying to help; innocent misunderstandings; food priorities in absurdly dangerous situations. Do not make his size or intelligence the sole joke.  
-**Arc:** Recognises gentleness as strength and learns to use his power deliberately to protect others.  
-**Performance:** Warm, sincere physical acting, comic pauses and expressive reactions.
-
-## LUMA — The mysterious guide
-**Role:** Magical connection to the Heartline mystery and dry-humour counterpoint.  
-**Personality:** Calm, observant, perceptive, private and quietly compassionate.  
-**Strengths:** Magical knowledge, insight, composure and pattern recognition.  
-**Flaws:** Withholds information, carries guilt or fear connected to the past, mistakes secrecy for protection.  
-**Comedy:** Deadpan observations while others panic; calm explanations of extraordinary events; subtle reactions.  
-**Arc:** Learns to trust friends with difficult truths and accept shared responsibility.  
-**Performance:** Measured speech, economical gestures, precise timing; composed but not emotionless.
-
-## BRAMBLE — The gentle giant (joins in Chapter 5)
-**Role:** New crew member, protector and emotional mirror for Momo.  
-**Personality:** Enormous, gentle, shy, cautious and afraid of causing harm.  
-**Strengths:** Great strength, endurance, patience and sensitivity to the mountain and natural world.  
-**Flaws:** Isolation, fear of his own strength and reluctance to act when action is needed.  
-**Comedy:** Trying to fit into tiny spaces or use delicate objects; apologising for harmless disturbances. Avoid repeating the same “big character breaks things” joke.  
-**Arc:** Learns strength is not inherently destructive. Choosing how to use it makes him a protector and friend.  
-**Performance:** Slow careful movements, soft voice, expressive eyes and gestures that communicate tenderness.
+Each profile covers character essence, personality, wants and needs, fears and false beliefs, strengths and limitations, comedy and performance direction, relationships, feature-wide character arc, visual continuity, animation rules, dialogue guidance, continuity checklist and canon/change control.
 
 ## Ensemble dynamics
-- Bobo and Zig: impulsive confidence versus sceptical intelligence.
-- Bobo and Luma: Bobo wants answers; Luma knows more than she initially reveals.
-- Zig and Momo: elaborate plans versus accidental outcomes, balanced by genuine affection.
-- Momo and Luma: gentle warmth versus dry observation.
-- Momo and Bramble: friendship built on mutual understanding and deliberate strength.
-- Bramble and Bobo: loud leadership initially overwhelms Bramble; Bobo learns to make space for quieter voices.
 
-## Voice and continuity rules
-Final voice actors, accents, pitch ranges, vocal samples and pronunciation guides remain unapproved. Give each character a distinct rhythm and vocabulary. Avoid making all characters deliver the same style of joke. Preserve emotional sincerity. Visual appearance, proportions, colours, costumes and reference sheets require a separate design phase and explicit approval.
+- **Bobo and Zig:** Impulsive confidence versus sceptical intelligence. Their conflict should produce useful friction and growing trust.
+- **Bobo and Luma:** Bobo wants answers; Luma knows more than she initially reveals. Both must learn to communicate honestly.
+- **Zig and Momo:** Technical plans meet literal, physical practicality. Their affection must remain clear beneath the comedy.
+- **Momo and Luma:** Gentle warmth gives Luma room to be vulnerable; dry observation balances Momo's openness.
+- **Momo and Bramble:** A central friendship built on understanding the fear of accidentally hurting others and learning deliberate strength.
+- **Bramble and Bobo:** Bobo's loud leadership initially overwhelms Bramble; Bobo learns to make room for quieter voices.
+
+## Feature-wide character rules
+
+1. The five heroes belong to one continuous feature film presented in eight connected episodes, not separate standalone movies.
+2. Character arcs must progress across episode boundaries. Do not reset a character's learning or relationships at the start of a new episode.
+3. Bobo, Zig, Momo and Luma are the original crew. Bramble is foreshadowed earlier but joins in Episode 5.
+4. Every character must have strengths, flaws, agency and meaningful contributions to the resolution.
+5. Comedy must arise from distinct personalities and situations. Do not give every character the same joke rhythm.
+6. Emotional sincerity is essential. Characters must not become caricatures of a single trait.
+7. The accepted character reference board is the visual source of truth. Exact silhouettes, anatomy, proportions, colours, materials, costumes and signature features must be copied from that board into technical model sheets—not guessed from narrative prose.
+8. Final voice actors, accents, pitch ranges, vocal samples and pronunciation guides remain unapproved.
+9. New backstory, powers, species lore, family relationships and permanent visual changes require executive-producer approval.
+
+## Visual model-sheet status
+
+The executive producer has accepted the displayed five-character reference board as the current visual baseline. This is not yet a complete technical model-sheet package. The next visual documentation stage must capture:
+- Front, side, back and three-quarter turnarounds.
+- Exact proportions and relative scale.
+- Approved colour palette values and material/texture references.
+- Facial-expression and mouth-shape libraries.
+- Neutral, action and signature poses.
+- Locomotion and deformation limits.
+- Approved costume, accessory and prop continuity.
+- Group scale comparison and interaction rules.
+
+No written profile in this folder overrides the accepted reference board.
