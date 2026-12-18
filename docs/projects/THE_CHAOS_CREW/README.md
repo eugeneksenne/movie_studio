@@ -18,7 +18,7 @@
 
 ## Project documents
 - CREATIVE_TREATMENT.md — approved premise, themes, characters and story direction.
-- CHARACTER_BIBLE.md — character identity, arcs and performance direction.
+- CHARACTER_BIBLE.md — cast index, ensemble dynamics and feature-wide character rules.\n- CHARACTER_BOBO.md — complete Bobo character profile.\n- CHARACTER_ZIG.md — complete Zig character profile.\n- CHARACTER_MOMO.md — complete Momo character profile.\n- CHARACTER_LUMA.md — complete Luma character profile.\n- CHARACTER_BRAMBLE.md — complete Bramble character profile.
 - WORLD_BIBLE.md — Wonderwild, Heartline rules and mystery.
 - EPISODE_OUTLINE.md — eight-episode structure of the continuous feature.
 - SCREENPLAY_EPISODE_01.md — Episode 1 screenplay draft.
