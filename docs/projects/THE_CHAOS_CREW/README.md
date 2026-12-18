@@ -17,16 +17,27 @@
 - Human approval is required before screenplay lock, detailed model-sheet lock, chargeable generation, final cut and publishing.
 
 ## Project documents
-- CREATIVE_TREATMENT.md — approved premise, themes, characters and story direction.
-- CHARACTER_BIBLE.md — cast index, ensemble dynamics and feature-wide character rules.\n- CHARACTER_BOBO.md — complete Bobo character profile.\n- CHARACTER_ZIG.md — complete Zig character profile.\n- CHARACTER_MOMO.md — complete Momo character profile.\n- CHARACTER_LUMA.md — complete Luma character profile.\n- CHARACTER_BRAMBLE.md — complete Bramble character profile.
-- WORLD_BIBLE.md — Wonderwild, Heartline rules and mystery.
-- EPISODE_OUTLINE.md — eight-episode structure of the continuous feature.
-- SCREENPLAY_EPISODE_01.md — Episode 1 screenplay draft.
-- EPISODE_01_SCENE_01_STORYBOARD.md — Scene 1 visual and sound storyboard breakdown.
-- PRODUCTION_STATUS.md — current gate and next actions.
+- [CREATIVE_TREATMENT.md](CREATIVE_TREATMENT.md) — approved premise, themes, characters and story direction.
+- [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md) — cast index, ensemble dynamics and feature-wide character rules.
+- [CHARACTER_BOBO.md](CHARACTER_BOBO.md) — complete Bobo character profile.
+- [CHARACTER_ZIG.md](CHARACTER_ZIG.md) — complete Zig character profile.
+- [CHARACTER_MOMO.md](CHARACTER_MOMO.md) — complete Momo character profile.
+- [CHARACTER_LUMA.md](CHARACTER_LUMA.md) — complete Luma character profile.
+- [CHARACTER_BRAMBLE.md](CHARACTER_BRAMBLE.md) — complete Bramble character profile.
+- [WORLD_BIBLE.md](WORLD_BIBLE.md) — Wonderwild, Heartline rules and mystery.
+- [EPISODE_OUTLINE.md](EPISODE_OUTLINE.md) — eight-episode structure of the continuous feature.
+- [SCREENPLAY_EPISODE_01.md](SCREENPLAY_EPISODE_01.md) — Episode 1 screenplay draft.
+- [EPISODE_01_SCENE_01_STORYBOARD.md](EPISODE_01_SCENE_01_STORYBOARD.md) — Scene 1 visual and sound storyboard breakdown.
+- [PRODUCTION_STATUS.md](PRODUCTION_STATUS.md) — current gate and next actions.
+- [assets/README.md](assets/README.md) — canonical visual asset library.
+- [assets/ASSET_PIPELINE.md](assets/ASSET_PIPELINE.md) — asset lifecycle, continuity and approval workflow.
+- [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) — asset IDs, states and production-package tracking.
 
 ## Format and continuity rules
 The eight episodes are connected sections of one feature film, not standalone films. Character arcs, relationships, geography, props, injuries, discoveries, time of day, and cause-and-effect must carry across episode boundaries. Each episode has a local dramatic progression while advancing the central Heartline story. Episode endings must lead naturally into the next episode; the final episode resolves the feature's central conflict.
+
+## Asset authority
+The `assets/` directory is the canonical visual-asset library. Its approved references and registered versions govern visual continuity across storyboards, prompts, shots, episodes and future franchise productions. The accepted character reference board is the current baseline; detailed production model sheets are still pending. Git stores lightweight references and documentation; heavy production media belongs in dedicated storage and is tracked by asset ID and version. Creating the asset library does not authorise paid generation or publishing.
 
 ## Status discipline
 The story treatment is approved. The character reference board is accepted as the current visual baseline, not as a substitute for detailed production model sheets. This does not lock the complete screenplay, final dialogue, shot list, production budget, generation settings or generated assets. Episode 1 remains a first draft and is not screenplay-locked. No image/video/audio generation or publishing is authorised.
