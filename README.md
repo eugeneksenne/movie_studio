@@ -45,22 +45,22 @@ These formats share the same production engine. Their profiles configure story s
 
 ## Repository map
 
-- `docs/architecture/` — system boundaries, agents, MCP contracts, security, and WorkBuddy operating model.
-- `docs/production/` — gated pipeline, workspace, generation jobs, continuity, workflow, and quality standards.
-- `docs/implementation/` — phased implementation plan and acceptance criteria.
-- `agents/` — agent role instructions (to be implemented).
-- `mcp/` — Studio Core MCP and adapter implementations (to be implemented).
-- `core/` — orchestration, approvals, asset registry, and budget logic (to be implemented).
-- `database/` — versioned PostgreSQL migrations (to be implemented).
-- `templates/` — reusable production documents (to be implemented).
-- `scripts/` — setup, validation, and backup utilities (to be implemented).
+- docs/architecture/ — system boundaries, agents, MCP contracts, security, WorkBuddy operating model.
+- docs/production/ — gated pipeline, workspace, generation jobs, continuity, workflow, quality standards.
+- docs/specifications/ — complete product and technical implementation specification index.
+- docs/implementation/ — phased implementation plan and acceptance criteria.
+- agents/, mcp/, core/, database/, templates/, scripts/ — implementation areas to be populated in roadmap order.
+
+## Specification baseline
+
+The implementation specification pack is indexed in [docs/specifications](docs/specifications/README.md). It covers product requirements, domain model, PostgreSQL schema, Studio Core, approval/budget controls, asset storage, provider adapters, ArtCraft/Blender, WorkBuddy agents, workspace UX, security, operations, and testing/acceptance.
 
 ## Current status
 
-**Architecture specifications expanded; implementation pending.** The repository now defines the provider-neutral gated pipeline, project workspace, generation job lifecycle, continuity system, and WorkBuddy operating model. No production service, database, MCP server, ArtCraft integration, or generation provider should be considered operational until implemented and tested.
+**Specification baseline created; implementation pending.** The repository defines the provider-neutral gated production pipeline and the detailed implementation contracts. No production service, database, MCP server, ArtCraft integration, or generation provider should be considered operational until implemented and tested.
 
-Start with [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Master Production Pipeline](docs/production/MASTER_PRODUCTION_PIPELINE.md), [WorkBuddy Operating Model](docs/architecture/WORKBUDDY_OPERATING_MODEL.md), and the [Implementation Roadmap](docs/implementation/ROADMAP.md).
+Start with [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Specification Index](docs/specifications/README.md), [Master Production Pipeline](docs/production/MASTER_PRODUCTION_PIPELINE.md), [WorkBuddy Operating Model](docs/architecture/WORKBUDDY_OPERATING_MODEL.md), and the [Implementation Roadmap](docs/implementation/ROADMAP.md).
 
 ## Development approach
 
-Implement the foundation in small, verifiable increments. Prefer documented interfaces and provider APIs over brittle UI automation. Use the existing `main` branch unless the repository owner requests another workflow. Never add credentials, generated media, private scripts, or licensed model files to Git.
+Implement in small, verifiable increments on the existing main branch. Prefer documented interfaces and provider APIs over brittle UI automation. Do not add CI workflows or deploy services without an explicit implementation decision. Never add credentials, generated media, private scripts, or licensed model files to Git.
