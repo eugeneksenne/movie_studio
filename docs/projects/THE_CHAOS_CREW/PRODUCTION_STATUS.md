@@ -27,8 +27,8 @@
 | Complete screenplay | Not complete | Must be reviewed as one continuous feature |
 | Environment and prop design packages | Not complete | Tracked in assets/ASSET_REGISTER.md |
 | Production asset files | Not started | Folder structure and asset standards exist; production artwork/models not yet created |
-| Provider/model capability check | Not recorded for this project | Verify connected providers and exact model IDs |
-| Production budget | Not approved | Required before chargeable generation |
+| Provider/model capability check | Architecture documented; verification pending | Google Flow, ArtCraft, Blender/MCP and editorial tool capabilities, access and exact versions must be verified before use |
+| Production architecture | Documented v1.0 | WorkBuddy orchestration; ArtCraft visual development; Google Flow AI shots; Blender/MCP controlled 3D; FilmCraft/FFmpeg editorial. Integrations are not claimed operational. |\n| Production pilot | Planned, not executed | Scene 1 establishing shot; exact storyboard shot ID and capability preflight required |\n| Production budget | Not approved | Required before chargeable generation |
 | Image/video/audio generation | Not authorised | No paid production generation approval granted |
 | Final cut / publishing | Not authorised | Requires later explicit approval |
 
@@ -66,7 +66,7 @@
 8. Build production models and rigs only after the corresponding design and technical gates are satisfied.
 9. Present the complete screenplay and production model sheets for the appropriate executive-producer approval gates.
 
-**Current lifecycle phase:** Feature screenplay and scene development  
+**Current lifecycle phase:** Feature screenplay and scene development; production architecture documented, pilot pending  
 **Current gate:** Episode 1 scene-by-scene development  
 **Next human decision:** Review and approve scenes as they are developed  
 **Production generation:** Paid production batches remain blocked pending exact approval
