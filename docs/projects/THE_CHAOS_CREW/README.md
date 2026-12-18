@@ -25,7 +25,7 @@
 - [CHARACTER_LUMA.md](CHARACTER_LUMA.md) — complete Luma character profile.
 - [CHARACTER_BRAMBLE.md](CHARACTER_BRAMBLE.md) — complete Bramble character profile.
 - [WORLD_BIBLE.md](WORLD_BIBLE.md) — Wonderwild, Heartline rules and mystery.
-- [EPISODE_OUTLINE.md](EPISODE_OUTLINE.md) — eight-episode structure of the continuous feature.
+- [EPISODE_OUTLINE.md](EPISODE_OUTLINE.md) — eight-chapter structure of the continuous feature.\n- [FEATURE_SCENE_BREAKDOWN.md](FEATURE_SCENE_BREAKDOWN.md) — comprehensive 50-scene architecture, scene objectives, planned timings, transitions, arc checkpoints and continuity rules.
 - [SCREENPLAY_EPISODE_01.md](SCREENPLAY_EPISODE_01.md) — Episode 1 screenplay draft.
 - [EPISODE_01_SCENE_01_STORYBOARD.md](EPISODE_01_SCENE_01_STORYBOARD.md) — Scene 1 visual and sound storyboard breakdown.
 - [PRODUCTION_STATUS.md](PRODUCTION_STATUS.md) — current gate and next actions.
