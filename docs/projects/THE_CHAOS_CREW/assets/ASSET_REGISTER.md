@@ -21,11 +21,11 @@ This register is the index of canonical visual assets. Add one entry per asset a
 
 | Asset ID | Name | Current visual authority | State | Production package |
 |---|---|---|---|---|
-| CHAR-BOBO | Bobo | Accepted five-character reference board | APPROVED baseline only | Detailed model sheet pending |
-| CHAR-ZIG | Zig | Accepted five-character reference board | APPROVED baseline only | Detailed model sheet pending |
-| CHAR-MOMO | Momo | Accepted five-character reference board | APPROVED baseline only | Detailed model sheet pending |
-| CHAR-LUMA | Luma | Accepted five-character reference board | APPROVED baseline only | Detailed model sheet pending |
-| CHAR-BRAMBLE | Bramble | Accepted five-character reference board | APPROVED baseline only | Detailed model sheet pending |
+| [CHAR-BOBO](characters/bobo/MODEL_SHEET_BRIEF.md) | Bobo | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
+| [CHAR-ZIG](characters/zig/MODEL_SHEET_BRIEF.md) | Zig | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
+| [CHAR-MOMO](characters/momo/MODEL_SHEET_BRIEF.md) | Momo | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
+| [CHAR-LUMA](characters/luma/MODEL_SHEET_BRIEF.md) | Luma | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
+| [CHAR-BRAMBLE](characters/bramble/MODEL_SHEET_BRIEF.md) | Bramble | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
 
 **Important:** “APPROVED baseline only” means the character's place in the accepted reference board is the approved visual baseline. It does not mean a complete technical model, rig, turnaround, palette specification or production-ready asset exists.
 
@@ -48,6 +48,10 @@ This register is the index of canonical visual assets. Add one entry per asset a
 | PROP-HEARTLINE-CRYSTAL | Heartline Crystal | CONCEPT | Design package pending |
 | PROP-SEALED-PACKAGE | Sealed delivery package | CONCEPT | Design package pending |
 | PROP-ZIG-GADGETS | Zig's inventions | CONCEPT | Individual recurring props to be registered separately |
+
+## Model sheet standard
+
+All principal-character briefs follow [MODEL_SHEET_STANDARD.md](characters/MODEL_SHEET_STANDARD.md). The briefs define required views, palette/material callouts, scale, expressions, rigging preparation and continuity checks. They intentionally do not invent visual details that cannot be verified against the accepted reference board.
 
 ## Register maintenance
 
