@@ -1,97 +1,71 @@
 # Production Workflow
 
-**Status:** Shared target workflow for live-action-style and animated productions.
+**Status:** Shared target workflow for live-action-style and animated productions; implementation pending.
 
 ## 1. Production profiles
 
-The studio supports:
-- Short film.
-- Episodic series.
-- Feature film.
+The studio supports short films, episodic series, and feature films. Each project selects a visual mode: live-action-style, animation, or hybrid. Profiles configure scope and delivery; they do not create separate production engines.
 
-Each project also selects a visual mode:
-- Live-action-style.
-- Animation.
-- Hybrid, when a production intentionally combines techniques.
+## 2. Gated lifecycle
 
-Profiles configure scope and delivery; they do not create separate production engines.
+The detailed lifecycle and hard-stop rules are defined in [Master Production Pipeline](MASTER_PRODUCTION_PIPELINE.md). The lifecycle has nine gates:
 
-## 2. Lifecycle gates
+A. Environment and capability check.
+B. Development brief.
+C. Screenplay.
+D. Asset breakdown and visual development.
+E. Pre-production.
+F. Generation batch approval.
+G. Production.
+H. Editorial assembly and quality assurance.
+I. Final approval and delivery.
 
-### Gate A — Development
-Deliverables: concept, genre, logline, synopsis, audience, tone, and creative brief.
-Approval: human approves premise and direction.
+A gate remains closed until the required human approval is recorded. No chargeable generation or downstream work may begin while its approval is pending.
 
-### Gate B — Screenwriting
-Deliverables: outline, acts or episode structure, scenes, dialogue, screenplay versions.
-Approval: human locks the screenplay version.
+## 3. Production hierarchy
 
-### Gate C — Visual development
-Deliverables: character bible, location bible, props, visual references, style guide, voice direction.
-Approval: human approves principal characters and core visual language.
+`Project -> Season (optional) -> Episode (optional) -> Act (optional) -> Scene -> Shot -> Take -> Asset`
 
-### Gate D — Pre-production
-Deliverables: scene breakdown, shot list, storyboards, camera plan, animation plan, asset dependencies, schedule, cost estimate.
-Approval: human approves production plan and budget envelope.
-
-### Gate E — Production
-Deliverables: generated stills, video takes, animation renders, dialogue, sound elements.
-Control: every generation is a traceable job; every take is retained; selected takes are explicitly marked.
-
-### Gate F — Post-production
-Deliverables: scene assemblies, timeline, dialogue edit, sound design, music, colour treatment, captions, review export.
-Approval: human reviews the cut and requests changes or approves final cut.
-
-### Gate G — Quality assurance
-Deliverables: continuity report, media integrity report, audio report, subtitle report, rights/provenance report, final master validation.
-Release is blocked by unresolved critical issues.
-
-### Gate H — Distribution
-Deliverables: master, trailer, vertical cutdowns, thumbnail, title, description, captions, credits, rights records.
-Publishing: manual by the human producer.
-
-## 3. Scene and shot hierarchy
-
-`Project -> Episode or Feature Act -> Scene -> Shot -> Take -> Asset`
-
-A short film may omit episode and act groupings where they add no value. Stable IDs are required at every level.
+A scene is a dramatic unit; a shot is an independently framed production/editing unit. A scene may contain multiple shots. A short film may omit episode and act groupings where they add no value.
 
 ## 4. Shot record
 
 Each shot should include:
-- Shot ID and scene ID.
-- Script page/scene reference.
-- Purpose and dramatic beat.
-- Characters, locations, props.
-- Shot size, angle, lens intent, camera movement.
-- Composition, lighting, time of day, visual style.
-- Performance and motion direction.
-- Dialogue and audio requirements.
-- Duration target and aspect ratio.
-- Reference asset IDs.
-- Provider capability constraints.
-- Budget estimate and approval state.
+- Stable shot ID and parent scene ID.
+- Screenplay version and beat reference.
+- Dramatic purpose and action.
+- Characters, locations, props, and exact locked asset-version IDs.
+- Shot size, angle, lens intent, camera movement, composition, and screen direction.
+- Lighting, time of day, visual style, and current continuity states.
+- Performance, motion, and animation direction.
+- Dialogue text, language, delivery, and timing.
+- Sound and music requirements.
+- Target duration, aspect ratio, resolution, and frame rate.
+- Provider capability constraints, prompt version, and reference mapping.
+- Estimated cost, approval ID, job IDs, and take status.
 
 ## 5. Takes and revisions
 
-- Never overwrite a take.
+- Never overwrite a take or approved asset version.
 - A shot may have multiple candidate takes.
-- Exactly one take may be designated active for a given cut version.
-- Replacing the active take preserves the previous selection in history.
-- Regeneration must reference the reason and source prompt/version.
-- A change to a locked screenplay or approved character bible triggers an impact review.
+- Exactly one take may be active for a given cut version.
+- Replacing an active take preserves selection history.
+- Regeneration records its reason, source prompt/version, approval, and job attempt.
+- Changes to locked screenplay or visual assets trigger dependency-impact review.
+- Regenerate the smallest practical unit, normally an individual shot.
 
-## 6. Scale-specific behaviour
+## 6. Production scale
 
-### Short films
-Optimise for a small cast, limited locations, compact shot lists, and rapid review.
+**Short films:** compact cast, locations, shot lists, and review cycles.
 
-### Episodic series
-Maintain a series bible, episode continuity, recurring character versions, location references, and season-level story arcs.
+**Episodic series:** series bible, season arcs, episode continuity, recurring character versions, and reusable locations.
 
-### Feature films
-Support acts, large scene counts, screenplay revisions, shooting units, reshoots, alternate cuts, and a locked final edit.
+**Feature films:** acts, large scene/shot counts, screenplay revisions, production units, reshoots, alternate cuts, and locked final edit.
 
-## 7. Production readiness
+## 7. Readiness
 
-A project is not production-ready merely because a screenplay exists. It needs approved visual references, a shot plan, asset dependencies, a budget envelope, and a recovery plan for provider failures.
+A project is not production-ready merely because a screenplay exists. It requires an approved screenplay, approved principal visual references, scene and shot plan, dependency mapping, budget envelope, provider capability check, storage plan, and recovery plan.
+
+## 8. Workspace and job tracking
+
+Follow [Project Workspace](PROJECT_WORKSPACE.md) for folders, manifests, task logs, naming, storage, and reconciliation. Follow [Generation Job Lifecycle](GENERATION_JOB_LIFECYCLE.md) for capability discovery, batch approval, asynchronous job handling, retries, verification, and cost accounting. Follow [Continuity System](CONTINUITY_SYSTEM.md) for immutable asset versions and shot reference mapping.
