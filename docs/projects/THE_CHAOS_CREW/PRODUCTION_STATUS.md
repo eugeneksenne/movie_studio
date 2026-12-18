@@ -28,7 +28,7 @@
 | Environment and prop design packages | Not complete | Tracked in assets/ASSET_REGISTER.md |
 | Production asset files | Not started | Folder structure and asset standards exist; production artwork/models not yet created |
 | Provider/model capability check | Architecture documented; verification pending | Google Flow, ArtCraft, Blender/MCP and editorial tool capabilities, access and exact versions must be verified before use |
-| Production architecture | Documented v1.0 | WorkBuddy orchestration; ArtCraft visual development; Google Flow AI shots; Blender/MCP controlled 3D; FilmCraft/FFmpeg editorial. Integrations are not claimed operational. |\n| Production pilot | Planned, not executed | Scene 1 establishing shot; exact storyboard shot ID and capability preflight required |\n| Production budget | Not approved | Required before chargeable generation |
+| Production architecture | Documented v1.1 | WorkBuddy orchestration; ArtCraft visual development; Google Flow + GTAI-1/flow-mcp candidate connector; Blender/MCP controlled 3D; FilmCraft/FFmpeg editorial. Integrations are not claimed operational. |\n| Google Flow MCP | Selected candidate; security review pending | GTAI-1/flow-mcp; local browser automation; inspect public security findings and Google terms before installation |\n| Production pilot | Planned, not executed | Scene 1 establishing shot; connector preflight, exact storyboard shot ID and capability check required |\n| Production budget | Not approved | Required before chargeable generation |
 | Image/video/audio generation | Not authorised | No paid production generation approval granted |
 | Final cut / publishing | Not authorised | Requires later explicit approval |
 
@@ -47,7 +47,7 @@
 - Human executive producer retains final creative authority.
 - Work on existing main branch; no test branch or CI workflow unless explicitly requested.
 - No credentials, secrets, generated media, private scripts or licensed model files in Git.
-- Do not claim any provider, model, ArtCraft integration or generation capability is operational without verification.
+- Do not claim any provider, model, ArtCraft integration, Flow MCP or generation capability is operational without verification.
 - No chargeable generation without a separate, exact batch approval.
 - No publishing without explicit approval.
 - Maintain original character and world designs; do not copy referenced studios, films or franchises.
