@@ -21,13 +21,13 @@ This register is the index of canonical visual assets. Add one entry per asset a
 
 | Asset ID | Name | Current visual authority | State | Production package |
 |---|---|---|---|---|
-| [CHAR-BOBO](characters/bobo/MODEL_SHEET_BRIEF.md) | Bobo | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
-| [CHAR-ZIG](characters/zig/MODEL_SHEET_BRIEF.md) | Zig | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
-| [CHAR-MOMO](characters/momo/MODEL_SHEET_BRIEF.md) | Momo | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
-| [CHAR-LUMA](characters/luma/MODEL_SHEET_BRIEF.md) | Luma | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
-| [CHAR-BRAMBLE](characters/bramble/MODEL_SHEET_BRIEF.md) | Bramble | Accepted five-character reference board | APPROVED baseline only | Brief created; visual extraction pending |
+| [CHAR-BOBO](characters/bobo/MODEL_SHEET_BRIEF.md) | Bobo | Accepted five-character reference board | APPROVED baseline only | v0.2 visual specification; orthographic artwork, numeric palette and technical validation pending |
+| [CHAR-ZIG](characters/zig/MODEL_SHEET_BRIEF.md) | Zig | Accepted five-character reference board | APPROVED baseline only | v0.2 visual specification; orthographic artwork, numeric palette and technical validation pending |
+| [CHAR-MOMO](characters/momo/MODEL_SHEET_BRIEF.md) | Momo | Accepted five-character reference board | APPROVED baseline only | v0.2 visual specification; orthographic artwork, numeric palette and technical validation pending |
+| [CHAR-LUMA](characters/luma/MODEL_SHEET_BRIEF.md) | Luma | Accepted five-character reference board | APPROVED baseline only | v0.2 visual specification; orthographic artwork, numeric palette and technical validation pending |
+| [CHAR-BRAMBLE](characters/bramble/MODEL_SHEET_BRIEF.md) | Bramble | Accepted five-character reference board | APPROVED baseline only | v0.2 visual specification; orthographic artwork, numeric palette and technical validation pending |
 
-**Important:** “APPROVED baseline only” means the character's place in the accepted reference board is the approved visual baseline. It does not mean a complete technical model, rig, turnaround, palette specification or production-ready asset exists.
+**Important:** “APPROVED baseline only” means the character's hero appearance in the accepted reference board is the approved visual direction. It does not mean a complete orthographic turnaround, numeric palette, production model, rig or production-ready asset exists.
 
 ## Environments
 
@@ -51,7 +51,7 @@ This register is the index of canonical visual assets. Add one entry per asset a
 
 ## Model sheet standard
 
-All principal-character briefs follow [MODEL_SHEET_STANDARD.md](characters/MODEL_SHEET_STANDARD.md). The briefs define required views, palette/material callouts, scale, expressions, rigging preparation and continuity checks. They intentionally do not invent visual details that cannot be verified against the accepted reference board.
+All principal-character specifications follow [MODEL_SHEET_STANDARD.md](characters/MODEL_SHEET_STANDARD.md). The five v0.2 character documents record the visible approved hero-design attributes and continuity invariants extracted from the accepted board. Orthographic turnarounds, hidden anatomy, exact measurements, numeric palette values and production rigs remain separate approval tasks.
 
 ## Register maintenance
 
