@@ -12,7 +12,7 @@
 | Target runtime | Planning target | Approximately 90 minutes; not verified |
 | Eight-episode structure | Approved direction | Episode allocations total approximately 90 minutes |
 | Main cast narrative direction | Approved direction | Bobo, Zig, Momo, Luma; Bramble joins in Episode 5 |
-| Character reference board | Accepted baseline | Current five-hero visual reference board accepted; detailed production model sheets and turnarounds remain to be developed |
+| Character reference board | Accepted baseline | Current five-hero visual reference board accepted; detailed production model sheets and turnarounds remain to be developed |\n| Individual character profiles | Created | Separate comprehensive profiles for Bobo, Zig, Momo, Luma and Bramble; exact visual details remain governed by accepted board |
 | World and magic rules | Treatment baseline | Details continue to be developed |
 | Episode 1 screenplay | First draft | Not timed, reviewed or locked |
 | Episode 1 Scene 1 storyboard | Developed draft | Nine-shot, approximately 70-second opening; no narrator; not locked |
@@ -49,7 +49,7 @@
 3. Draft Episodes 2–8 as connected sections of the same feature.
 4. Perform a feature-wide pass for plot logic, setup/payoff, character arcs, humour variety, scene transitions and world/magic consistency.
 5. Time the full screenplay and revise to the approximately 90-minute target.
-6. Develop detailed character model sheets from the accepted visual reference board.
+6. Transcribe the accepted visual reference board into detailed character model sheets, turnarounds, palette and scale guides.
 7. Present the complete screenplay and production model sheets for the appropriate executive-producer approval gates.
 
 **Current lifecycle phase:** Feature screenplay and scene development  
