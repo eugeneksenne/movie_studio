@@ -72,3 +72,14 @@ Git is for lightweight references, manifests and documentation. Heavy production
 ## Approval gates
 
 No paid generation, bulk asset generation, final cut or publishing is authorised by creating this workflow. Exact chargeable batches and publishing require separate explicit approval.
+
+
+## Tool hand-off and production records
+
+The project-wide tool responsibilities and hand-offs are defined in [../PRODUCTION_ARCHITECTURE.md](../PRODUCTION_ARCHITECTURE.md). The first controlled test is defined in [../PRODUCTION_PILOT_PLAN.md](../PRODUCTION_PILOT_PLAN.md).
+
+For each generated or rendered asset, preserve the originating prompt/request, provider and model/version, settings, reference asset IDs/versions, cost/credit estimate and actual usage, result ID, source locator, checksum where available, review notes and approval state. Keep original outputs separate from edited derivatives. A generated result remains CONCEPT until it has passed creative review and is explicitly approved.
+
+Google Flow may be used for AI-assisted shot generation and scene sequencing; ArtCraft for visual development and supported asset exploration; Blender for deterministic scene, rig, camera and animation control; FilmCraft/FFmpeg for editorial and finishing. These are workflow assignments, not claims that connectors or runtimes are installed. Check the current capabilities, model availability, region restrictions and costs in each service before use.
+
+MCP tools require a separate security and capability review. Blender MCP must run in an isolated environment with least privilege because it may execute code in Blender's Python environment.
