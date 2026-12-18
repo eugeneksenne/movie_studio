@@ -1,6 +1,6 @@
 # THE CHAOS CREW — Production Architecture
 
-**Document version:** 1.0  
+**Document version:** 1.1  
 **Status:** Approved workflow direction; integrations and runtime not yet verified  
 **Project ID:** CHAOS-CREW-001  
 **Creative authority:** Human executive producer
@@ -19,7 +19,7 @@ This document records the intended architecture. It does not claim that any prov
 |---|---|---|---|
 | WorkBuddy | Orchestration and production tracking | Coordinate briefs, shot manifests, asset versions, review gates, task status and hand-offs | Does not approve creative changes or spend credits without approval |
 | ArtCraft | Visual development and asset exploration | Concept images, reference editing, visual composition, image/video/3D exploration where supported | Not the canonical source of character design unless a resulting version is approved |
-| Google Flow | AI-assisted filmmaking and shot generation | Generate image/video shots from text, ingredients/references and frames; iterate and sequence clips using supported Flow features | Not a guarantee of frame-accurate continuity, final feature assembly or approved character canon |
+| Google Flow + GTAI-1/flow-mcp | AI-assisted filmmaking and local MCP automation | Use Flow's own web interface and account credits for still/video generation, reference images, character assets, scene continuation/editing, asset retrieval and supported local assembly tools exposed by the connector | Community-maintained browser automation, not a Google-official API or guaranteed stable integration; not the canonical asset store or final editorial authority |
 | Blender + MCP | Deterministic 3D scene and animation control | Reusable models, rigs, environments, blocking, camera, lighting, animation, render and interchange | MCP is not trusted by default; generated code must run in an isolated, controlled environment |
 | FilmCraft / FFmpeg | Editorial and finishing | Assemble approved shots, dialogue, music, effects, titles, mixes, exports and technical QC | No final cut or publication without explicit approval |
 | Dedicated media storage | Heavy production files | Native project files, models, rigs, caches, audio sessions, generated clips, renders and masters | Not a substitute for asset register, versioning or backup |
@@ -84,7 +84,37 @@ Flow's model and duration options change. At the time this architecture was reco
 
 Google announced a multi-shot Flow Agent preview on 15 December 2026, up to 60 seconds per generated multi-shot video, with early access limited to eligible Google AI Ultra subscribers on desktop web. Treat this as an optional preview capability, not a guaranteed production dependency. Verify account eligibility and availability before planning around it.
 
-## 6. MCP and execution security
+## 6. Google Flow MCP — selected connector
+
+**Repository:** [GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp)  
+**Intended role:** Local MCP bridge that drives the Google Flow web interface in a dedicated Chrome profile using the user's Flow account/credits. It is not a Google-hosted API, not an official Google MCP server and not a cloud-hosted service. It depends on browser UI behaviour and may break when Google changes Flow.
+
+### Reported capabilities from the project README
+- Session/status inspection, including sign-in/project/credit state.
+- Queue image and video generations with model, aspect ratio, duration, resolution, variants, reference images and first/last frames.
+- Wait, cancel and retry jobs; list/download existing Flow project assets.
+- Reuse project character assets and reference images; continue from prior clips and extend/edit clips where supported.
+- Narration, transcription, captions and local FFmpeg assembly utilities are also exposed. These must be tested separately and are not assumed to meet feature-film finishing requirements.
+- The project describes generation pacing and a per-scene `max_credits` cap. This is a useful guardrail, not a substitute for our own exact-batch approval gate.
+
+### Deployment constraints
+- The project README/getting-started guide specifies a local macOS or Windows 10/11 computer, Node.js 22+, Chrome and local helper dependencies. It says the computer must remain awake while the browser automation is working.
+- The connector controls a dedicated local Chrome profile and requires the user to sign into Google and open a Flow project. Do not send passwords, cookies, API keys or session files into chat or GitHub.
+- Because this operates a local browser, it must run on the user's supported local machine or another explicitly managed workstation. Do not assume it can run inside WorkBuddy's cloud environment or from an Android phone.
+- Pin a reviewed commit for initial use; do not blindly auto-update. Record the exact commit SHA and dependency audit at installation time.
+
+### Security and policy preflight — mandatory
+- The public repository includes a reported security/data-handling issue describing a download watcher that may move unrelated files from `~/Downloads`, a localhost Chrome remote-debugging port that can control the signed-in session, and output-path traversal concerns. The issue author reported no evidence of malicious activity, but these findings still require code inspection and verification of fixes before use.
+- Before installation, inspect the current source for download filtering/copy-only behaviour, output-path canonicalisation, CDP binding/access, authentication boundaries, dependency advisories and secret handling. Use a dedicated Chrome profile and a dedicated output directory containing no unrelated files.
+- Keep the Chrome automation window closed when not actively using it. Do not use a primary Google account containing sensitive material until the risks have been reviewed; a dedicated production Google account is preferable if permitted by Google and the user.
+- Review Google's current terms and Flow policies before browser automation. The connector itself warns that automating the Flow web interface may be against Google's terms and that UI changes can break it. We must not attempt to evade CAPTCHA, rate limits or access controls.
+- The repository currently advertises ISC licensing. Verify the licence file at the exact pinned commit before redistribution or commercial packaging; using the tool does not grant rights to generated assets beyond the applicable provider terms.
+- Never pass a generation request to this MCP without a visible credit quote/maximum cap and our separate approval for chargeable work. If the connector cannot show a reliable quote or enforce the approved cap, do not use it for paid generation.
+
+### Integration decision
+Adopt GTAI-1/flow-mcp as the **preferred candidate Flow connector**, conditional on source/security review, terms review, local installation and a non-chargeable smoke test. It is not yet installed, connected or verified in this project. Do not substitute a different Flow MCP without recording a new evaluation.
+
+## 7. MCP and execution security
 
 - MCP connector availability is not assumed. Distinguish official integrations, experimental previews and community-maintained servers.
 - Before connecting any MCP server, record repository/provider, maintainer, licence, release/commit, required permissions, network access, authentication method, data handling and known issues.
@@ -93,7 +123,7 @@ Google announced a multi-shot Flow Agent preview on 15 December 2026, up to 60 s
 - Do not expose private project media or credentials to an unreviewed connector.
 - A successful documentation update does not mean a connector has been installed, authenticated or tested.
 
-## 7. Asset and shot records
+## 8. Asset and shot records
 
 Every shot record should include:
 - Shot ID, scene ID, episode/chapter, screenplay revision and storyboard revision.
@@ -107,7 +137,7 @@ Every shot record should include:
 
 See [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) for canonical asset tracking and [PRODUCTION_PILOT_PLAN.md](PRODUCTION_PILOT_PLAN.md) for the first controlled test.
 
-## 8. Cost and approval controls
+## 9. Cost and approval controls
 
 - No chargeable image, video, audio, 3D or cloud-render batch is authorised by this architecture.
 - Before a paid batch, present the exact provider, model, number of outputs, duration/resolution, reference assets, estimated credits/currency, maximum spend and intended deliverables.
@@ -116,7 +146,7 @@ See [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) for canonical asset tra
 - No automatic retries that can create additional charges without an approved cap.
 - No final cut, public release or publishing without explicit approval.
 
-## 9. Storage, backup and portability
+## 10. Storage, backup and portability
 
 - GitHub stores lightweight specifications, manifests, prompt records, small previews and approved documentation.
 - Dedicated media storage holds heavy binary files. Each file must have a stable asset/shot ID, immutable version, storage locator and checksum where available.
@@ -124,7 +154,7 @@ See [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) for canonical asset tra
 - Keep an exportable copy of approved assets and edit decisions so the project is not locked to one provider.
 - Never commit credentials, private scripts, licensed model weights or large generated media dumps to Git.
 
-## 10. Quality gates
+## 11. Quality gates
 
 | Gate | Required evidence | Result |
 |---|---|---|
@@ -137,10 +167,11 @@ See [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) for canonical asset tra
 | G6 — Feature locked | Full-film review and explicit approval | Master export may be prepared |
 | G7 — Release approved | Explicit publishing approval and rights/QC checks | Release may proceed |
 
-## 11. Current implementation status
+## 12. Current implementation status
 
 - Workflow architecture: documented.
 - Google Flow: selected as a production tool candidate; account entitlement, region/model availability and project workflow still require verification.
+- GTAI-1/flow-mcp: selected as preferred connector candidate; not installed or verified. Source/security and Google terms review are mandatory before installation.
 - ArtCraft: selected as a visual-development tool candidate; exact service and connector must be identified and verified before integration.
 - Blender: selected for controlled 3D production; version, runtime and asset pipeline remain to be established.
 - Blender MCP: not installed or verified.
@@ -149,6 +180,7 @@ See [assets/ASSET_REGISTER.md](assets/ASSET_REGISTER.md) for canonical asset tra
 - FFmpeg: proposed fallback/finishing utility; runtime not verified.
 - WorkBuddy orchestration: intended design; automation implementation and runtime not verified.
 - Paid generation: not authorised.
+- Flow MCP local runtime: not installed; local workstation, Node/Chrome prerequisites, account login and dedicated output path remain pending.
 - Production pilot: not yet executed.
 
 ## References
