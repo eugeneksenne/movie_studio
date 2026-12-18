@@ -47,4 +47,4 @@ Do not overwrite approved versions. Keep a change note when a new version supers
 
 The accepted character reference board is the baseline, but its exact technical details still need to be transcribed into production model sheets. Do not invent missing proportions, palette values, anatomy, materials or turnaround details. All other folders begin as structured placeholders until real assets are created and reviewed.
 
-See [ASSET_PIPELINE.md](ASSET_PIPELINE.md) for the workflow and [ASSET_REGISTER.md](ASSET_REGISTER.md) for the index.
+See [ASSET_PIPELINE.md](ASSET_PIPELINE.md) for the workflow and [ASSET_REGISTER.md](ASSET_REGISTER.md) for the index. The project-wide tool hand-offs are in [../PRODUCTION_ARCHITECTURE.md](../PRODUCTION_ARCHITECTURE.md), and the first controlled test is in [../PRODUCTION_PILOT_PLAN.md](../PRODUCTION_PILOT_PLAN.md).
