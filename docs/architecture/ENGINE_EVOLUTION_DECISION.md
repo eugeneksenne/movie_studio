@@ -73,6 +73,20 @@ Use the reviewed upstream repository to accelerate technique discovery and visua
 
 The detailed workflow and acceptance rules are in [C++ 3D Styles Integration](CPP_3D_STYLES_INTEGRATION.md) and the [AURORA playbook](../../agents/aurora/references/CPP_3D_STYLES_PLAYBOOK.md).
 
+## Just Add Z character-pipeline evaluation
+
+The upstream [lurkar/just-add-z](https://github.com/lurkar/just-add-z) repository has been reviewed as an optional character preparation and motion-intake candidate (plugin version 0.5.0, main branch at review). It provides image/multi-view-to-3D character creation, humanoid rigging, Mixamo/BVH motion intake and retargeting, frame-sampled motion diagnostics, mesh inspection, and GLB/FBX/USDZ export.
+
+It is not a production renderer and must not replace the native C++ engine. The proposed boundary is a staged file-based handoff: Just Add Z creates a candidate asset/motion; Studio Core records provenance and immutable versions; the native C++ engine performs the authoritative import, animation, scene assembly and rendering. WorkBuddy compatibility is not assumed from the upstream Claude Code plugin.
+
+The pilot must verify rig hierarchy, rest/bind pose, skin weights, coordinate axes, units, materials, texture references, clip timing, root motion and deformation after import into the C++ engine. Upstream motion checks are supplementary diagnostics, not proof of production-quality acting or motion. Their coverage is limited and every diagnostic image must be inspected.
+
+The top-level upstream licence is MIT, but bundled engines/models/dependencies have separate terms. In particular, DINOv3 and Llama 3 have their own terms, and the SkinTokens route includes a Blender/GPL-3.0 module. Review the exact selected component bill of materials and intended distribution before adoption. Do not infer that all model weights or bundled assets are MIT-licensed.
+
+The upstream offers AI video/effect-video features; these are explicitly excluded. No Wan 2.2 or other generated video may enter Movie Studio. Blender is not mandatory. If a specific rigging path requires Blender, keep it optional and isolated. Keep the upstream local server loopback-only, do not expose it to a network, and sandbox its process and filesystem access.
+
+The integration spec and AURORA workflow are [Just Add Z Integration](JUST_ADD_Z_INTEGRATION.md) and [Just Add Z Character Pipeline](../../agents/aurora/references/JUST_ADD_Z_CHARACTER_PIPELINE.md).
+
 ## Evolution sequence
 
 1. Reproduce the existing short video unchanged.
