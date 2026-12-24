@@ -119,3 +119,16 @@
 - Do not commit generated media, credentials or provider model files.
 - Do not mark a phase complete until its exit criteria are demonstrated.
 - Preserve prior versions and takes; never overwrite production history.
+
+## AURORA implementation overlay
+
+AURORA is an integrated capability, not a separate application. Its design and reusable Codex skill are documented, but runtime implementation remains pending.
+
+- **Phase 0:** validate Python/Blender compatibility, WorkBuddy invocation, workstation/cloud boundaries and pinned tool/provider capabilities. C++ is optional and requires profiling evidence.
+- **Phase 2:** implement verified Blender and AI-provider adapter paths with isolated execution, capability discovery and registered output verification.
+- **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, method allocation and continuity/dependency analysis.
+- **Phase 4:** connect approved AI generation batches, prompt/reference versioning, asynchronous reconciliation and take registration.
+- **Phase 5:** demonstrate deterministic 3D, AI-generated and hybrid sequence assembly with sound and editorial handoff.
+- **Phase 7:** complete separate 3D and AI/hybrid pilots and validate cross-method character continuity.
+
+No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md.
