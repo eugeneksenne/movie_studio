@@ -24,7 +24,8 @@ Studio Core — project state, workflow, approvals, budgets, audit
           +---- Image Provider MCP adapters
           +---- Video Provider MCP adapters
           +---- Voice / Audio MCP adapters
-          +---- Blender Adapter
+          +---- Native C++ Animation Engine Adapter (primary)
+          +---- Optional Blender / DCC Adapter
           +---- Post-production Adapter
           |
           v
@@ -111,7 +112,7 @@ The system must not require local GPU video generation. It must remain usable on
 | Integration | MCP |
 | Production state | PostgreSQL |
 | Media generation | Pluggable providers |
-| 3D / animation | Blender adapter |
+| 3D / animation | Existing C++ engine adapter (primary); optional Blender/DCC adapter |
 | Media processing | FFmpeg and reviewable editing tools |
 | Deployment | Hybrid |
 | Release approval | Human, manual |
