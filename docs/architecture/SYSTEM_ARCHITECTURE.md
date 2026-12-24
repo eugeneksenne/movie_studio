@@ -22,7 +22,6 @@ Studio Core — project state, workflow, approvals, budgets, audit
           +---- Studio Core MCP
           +---- ArtCraft Adapter MCP
           +---- Image Provider MCP adapters
-          +---- Video Provider MCP adapters
           +---- Voice / Audio MCP adapters
           +---- Native C++ Animation Engine Adapter (primary)
           +---- Optional Blender / DCC Adapter
@@ -49,7 +48,7 @@ Owns project and production state. It validates transitions, tracks dependencies
 Inspects the installed ArtCraft version and exposes only capabilities verified to work. Prefer documented APIs, command interfaces, or stable file formats. Use computer interaction only for capabilities that lack supported programmatic interfaces. Never represent a planned or unavailable ArtCraft MCP feature as implemented.
 
 ### Provider adapters
-Wrap image, video, voice, and audio services behind stable studio contracts. Each adapter declares capabilities, constraints, cost-estimation support, asynchronous job behaviour, and licence metadata requirements.
+Wrap approved source-asset, voice, and audio services behind stable studio contracts. AI video-generation providers are excluded; rendered footage is produced by the native animation engine. Each adapter declares capabilities, constraints, cost-estimation support, asynchronous job behaviour, and licence metadata requirements.
 
 ### Native C++ Animation Engine Adapter
 Wraps the existing C++ workflow reported to have produced a short 3D animation through WorkBuddy. The adapter must be based on the actual source and executable workflow, not assumptions. It exposes only verified operations and records engine build identity, inputs, settings, logs, resource use and output checksums.
