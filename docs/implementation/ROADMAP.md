@@ -79,6 +79,7 @@
 - [ ] Implement asset brief/prompt versioning, batch approvals, budget reservations, asynchronous status and cost reconciliation.
 - [ ] Implement secure asset retrieval, validation, cleanup/import and provenance registration.
 - [ ] Implement geometry, topology, scale, UV/material and rig-readiness checks appropriate to each asset type.
+- [ ] Evaluate Just Add Z on one approved character as an optional source-mesh/rig preparation tool; record exact upstream commit, selected component licences, GPU/resource profile and native C++ import results. No adoption before the Phase 5 round-trip pilot passes.
 - [ ] Register immutable character, prop, environment, texture and material versions with reference lineage.
 - [ ] Add asset comparison, approval and dependency-impact reporting.
 
