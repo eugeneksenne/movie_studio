@@ -19,7 +19,7 @@ Status: Baseline implementation specification set. Implementation is not implied
 | TESTING_ACCEPTANCE_SPECIFICATION.md | Test layers, invariants and phase acceptance |
 
 | AURORA_DIRECTING_SYSTEM.md (architecture) | Asset-based animation directing, Blender scene production and rendering |
-| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |
+| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |\n| agents/aurora/references/DIRECTOR_GUIDE.md | Shot grammar, cinematography, performance and shot-card template |\n| agents/aurora/references/EPISODE_BLUEPRINTS.md | 25-minute episode profile, sequence planning and runtime validation |\n| agents/aurora/references/ANIMATION_AND_LIP_SYNC.md | Asset readiness, animation workflow, rig checks and dialogue sync |\n| agents/aurora/references/REVIEW_AND_QC.md | Evidence-based creative/technical review and delivery QC |
 
 ## Authority
 
