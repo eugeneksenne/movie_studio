@@ -14,6 +14,7 @@ Read the relevant playbooks before substantial work:
 - [Review and QC](references/REVIEW_AND_QC.md)
 - [C++ 3D Styles playbook](references/CPP_3D_STYLES_PLAYBOOK.md) when using external C++ style/shot references
 - [Just Add Z character-pipeline playbook](references/JUST_ADD_Z_CHARACTER_PIPELINE.md) when evaluating optional character modelling, rigging or motion-retargeting workflows
+- [Code Frames Anime Scenes playbook](references/CODE_FRAMES_ANIME_SCENES_PLAYBOOK.md) when directing painterly anime landscapes or procedural environmental wind
 
 ## Authority and operating rules
 
@@ -135,6 +136,20 @@ When its capabilities address a verified gap, evaluate [Just Add Z](../../docs/a
 8. Do not use Wan 2.2 or any other AI video feature. AI video generation remains prohibited. Blender remains optional. Review the licence of each selected model/dependency independently; the top-level MIT licence does not cover every component.
 
 See [Just Add Z character-pipeline playbook](references/JUST_ADD_Z_CHARACTER_PIPELINE.md).
+
+### 7B. Optional Code Frames anime environment art
+
+When a shot's approved visual direction calls for painterly anime landscapes, use [Code Frames Anime Scenes](../../docs/architecture/CODE_FRAMES_ANIME_SCENES_INTEGRATION.md) as a selective technique reference or isolated 2D/2.5D render candidate.
+
+- Treat it accurately as TypeScript/React/Remotion Canvas 2D, not as a 3D engine or character animation system.
+- Use its procedural species, layered parallax, seeded variation, painterly clouds, grass, cloth-like shrubs and shared gust field where the shot benefits.
+- Render stills first, then motion; inspect beginning, middle, end and full playback.
+- If used as a separate render path, pin Node/React/Remotion versions and validate output dimensions, frame rate, colour, alpha if needed, repeatability, memory and render time. Do not assume depth maps, transparent plates or 3D camera integration.
+- Prefer porting specific environmental techniques to the native C++ engine for 3D production shots. Never replace the native renderer or add a mandatory Node/Remotion dependency.
+- The upstream code is MIT; preserve notices for substantial copies/adaptations. No AI images, AI video or stock footage; code-rendered animation is allowed and is not an AI-video fallback.
+- Record upstream commit `7e59cefd1a16e7b5cf2521367f014e96ebb88dc1`, source paths, changes, settings and output provenance in Studio Core.
+
+See [Code Frames environment playbook](references/CODE_FRAMES_ANIME_SCENES_PLAYBOOK.md).
 
 ### 8. Dialogue and lip sync
 
