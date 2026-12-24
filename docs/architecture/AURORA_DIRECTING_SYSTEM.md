@@ -6,7 +6,7 @@
 
 ## 1. Purpose and authority
 
-AURORA turns an approved creative intention and screenplay into a coherent, executable cinematic plan; directs creation and animation of reusable production assets; stages and renders scenes and shots in Blender; reviews rendered takes against the directing plan; and hands approved footage to Movie Studio editorial and delivery workflows.
+AURORA turns an approved creative intention and screenplay into a coherent, executable cinematic plan; directs creation and animation of reusable production assets; stages and renders scenes and shots through Movie Studio's native C++ animation engine; reviews rendered takes against the directing plan; and hands approved footage to Movie Studio editorial and delivery workflows.
 
 The human producer/director remains the final creative authority. AURORA may recommend and prepare work, but may not lock a screenplay, approve its own creative output, authorise chargeable asset generation, approve a final cut, or publish.
 
@@ -15,9 +15,11 @@ The human producer/director remains the final creative authority. AURORA may rec
 - WorkBuddy: task coordinator and invocation surface for AURORA and specialist roles.
 - AURORA: creative direction, dramatic interpretation, shot planning, cross-method directing, continuity intent and creative review.
 - ArtCraft: visual-crafting environment through its separately capability-verified adapter.
-- Blender: deterministic 3D scene, rig, animation, simulation and rendering environment through its adapter.
+- Native C++ animation engine: primary scene, animation and rendering execution path, subject to source/runtime audit and capability verification.
+- Blender and other DCC tools: optional specialist environments through adapters; never mandatory.
 - Asset-creation tools: optional, replaceable image/concept/texture/mesh-generation adapters used to create source assets only; they do not generate finished video.
-- Blender animation/rendering: creates motion, scene animation and rendered footage from registered production assets.
+- Native engine animation/rendering: primary path for creating motion, scene animation and rendered footage from registered production assets.
+- Optional DCC animation/rendering: used only for verified tasks that the native engine does not yet support well.
 - FFmpeg and approved editorial tools: media inspection, assembly, sound finishing and exports.
 
 AURORA must never create a shadow source of truth. All durable outputs are registered as versioned Movie Studio artefacts.
@@ -27,20 +29,20 @@ AURORA must never create a shadow source of truth. All durable outputs are regis
 There is one finished-footage pipeline: **production assets are animated and rendered into video**. AI video generators are explicitly excluded. They must not be proposed, called, integrated or used as fallback tools.
 
 AURORA supports asset-creation routes:
-- `procedural_or_manual`: create or refine assets using Blender, ArtCraft and other verified creative tools.
+- `procedural_or_manual`: create or refine assets using the native engine's verified procedural capabilities and optional verified creative tools such as Blender or ArtCraft.
 - `ai_assisted_assets`: optionally use image/concept/texture/mesh-generation tools to create source assets only, subject to capability, rights and approval checks. Outputs must be inspected, cleaned, topology-checked, retopologised where needed, textured, rigged and registered before production use.
 - `hybrid_assets`: combine manually/procedurally built assets with approved AI-assisted source assets.
 
-These are asset-creation methods, not video-production modes. All final movement is authored, rigged, keyframed, simulated, retargeted or otherwise executed in the animation pipeline, primarily Blender. All final footage is rendered from the approved animated scene and its registered assets.
+These are asset-creation methods, not video-production modes. All final movement is authored, rigged, keyframed, simulated, retargeted or otherwise executed in the animation pipeline, primarily through the native C++ engine. All final footage is rendered from the approved animated scene and its registered assets.
 
 ### Asset creation and preparation
 AURORA directs character, creature, prop, set, environment, texture and material creation. Each asset receives a stable identity, version, scale, topology/rig requirements, materials, approved reference lineage, rights/provenance and validation status. AI-assisted tools may create source imagery or source geometry, but those outputs are not footage and are not production-ready until inspected, prepared and registered.
 
 ### Animation and rendering path
-AURORA produces scene layout, blocking, camera, lens, lighting, performance, rigging, animation, simulation and render briefs. Blender is the primary execution environment. Characters and other assets are animated through keyframes, procedural animation, constraints, simulations or validated motion-retargeting workflows. The Blender adapter validates installed version and capabilities, runs bounded scripts in an isolated project workspace, records exact inputs/settings/logs and verifies rendered files. No arbitrary agent-authored script runs on the host without sandboxing and policy checks.
+AURORA produces scene layout, blocking, camera, lens, lighting, performance, rigging, animation, simulation and render briefs. The native C++ engine is the primary execution environment. Characters and other assets are animated through whichever capabilities are verified in the engine, including keyframes, procedural animation, constraints, simulations or validated motion-retargeting workflows. The engine adapter must expose a capability inventory, version/build identity, bounded job execution, structured logs and verified output registration. Blender may provide optional specialist workflows through a separately validated adapter. No arbitrary agent-authored script runs on the host without sandboxing and policy checks.
 
 ### Finished footage
-A shot is complete only when the approved Blender scene has rendered frames, the image sequence has passed validation, and the final video file has been assembled/encoded and registered with provenance. AI-generated video clips are prohibited, including as placeholders, transitions, inserts, background plates or emergency fallbacks.
+A shot is complete only when the approved native-engine scene (or explicitly approved optional DCC scene) has rendered frames, the image sequence has passed validation, and the final video file has been assembled/encoded and registered with provenance. AI-generated video clips are prohibited, including as placeholders, transitions, inserts, background plates or emergency fallbacks.
 
 ## 3. Director workflow
 
@@ -77,12 +79,12 @@ Every shot plan must use a structured, versioned record with at least:
 | Audio | Dialogue, language/delivery, ambience, effects, music cue and sync requirements |
 | Asset creation route | Procedural/manual, AI-assisted source assets, or documented combination; tools and rationale |
 | Animation method | Keyframed, procedural, simulation, retargeted or documented combination; rig/action dependencies |
-| Render pipeline | Blender version, scene version, render engine, frame range, resolution, frame rate, quality settings, image sequence and encoding profile |
+| Render pipeline | engine/tool name and version, scene version, render backend, frame range, resolution, frame rate, quality settings, image sequence and encoding profile |
 | References | Exact ordered immutable asset-version IDs and per-request reference labels |
 | Technical | Duration, aspect ratio, resolution, frame rate, colour/audio requirements and delivery format |
 | Dependencies | Required assets, prior shots, state continuity and downstream impact |
 | Acceptance | Creative criteria, technical checks, known risks and human review questions |
-| Provenance | Asset source, prompt/script version, tool/model version where applicable, Blender version, settings, job/attempt IDs, costs and output asset IDs |
+| Provenance | Asset source, prompt/script version, tool/model version where applicable, engine/tool version, settings, job/attempt IDs, costs and output asset IDs |
 
 A shot must not be marked ready if required identity, geography, screenplay, reference, capability or approval inputs are missing. Explicitly mark optional fields as not applicable; do not invent values.
 
@@ -133,13 +135,13 @@ AURORA's Director role synthesises recommendations and resolves creative trade-o
 
 ## 8. Technical architecture
 
-**Primary orchestration:** Python, using typed domain models and explicit adapter interfaces. Python is the control plane for WorkBuddy tasks, asset preparation, Blender's Python API, scene construction, rig/animation automation, render orchestration, media metadata and validation.
+**Primary orchestration:** Python, using typed domain models and explicit adapter interfaces. Python is the control plane for WorkBuddy tasks, asset preparation, scene construction, animation/render orchestration, media metadata and validation. It calls the native C++ engine through a verified, versioned interface; it does not reimplement the renderer.
 
-**Native performance:** C++20 is optional and reserved for measured bottlenecks such as high-throughput image/video analysis, custom geometry processing or performance-critical media components. It is not the primary application framework and must not be introduced before profiling demonstrates a need.
+**Native engine:** The existing C++ implementation is the primary animation/rendering engine to preserve and evolve. Its language standard, graphics API, renderer, animation architecture, build system and performance characteristics must be discovered from source and runtime evidence. Do not replace or rewrite working components without measured evidence and an approved migration plan. Python remains orchestration; C++ is not merely an optional performance add-on.
 
 **Interchange:** versioned JSON schemas for shot plans, task envelopes, adapter capabilities and production manifests. Validate schemas at boundaries; reject unknown fields where unsafe.
 
-**Adapters:** Blender, ArtCraft, optional still-image/texture/mesh asset tools, voice/audio tools and post-production tools implement capability discovery and narrow operations. AURORA has no AI video-generation adapter. Never assume a CLI, MCP server, plugin or API exists until the installed version has been inspected and tested.
+**Adapters:** Native C++ engine, optional Blender/DCC tools, ArtCraft, optional still-image/texture/mesh asset tools, voice/audio tools and post-production tools implement capability discovery and narrow operations. AURORA has no AI video-generation adapter. Never assume a CLI, MCP server, plugin or API exists until the installed version has been inspected and tested.
 
 **Media:** media files live in Movie Studio's configured asset storage, not Git. Keep metadata, checksums and provenance in Studio Core. Preserve source masters and register derivatives independently.
 
@@ -147,7 +149,8 @@ AURORA's Director role synthesises recommendations and resolves creative trade-o
 
 ## 9. Toolchain policy
 
-- Blender is the primary deterministic 3D environment, subject to pinned-version verification.
+- The existing native C++ engine is the primary deterministic 3D animation/rendering environment, pending source and runtime audit.
+- Blender is optional and adopted only for verified complementary capabilities.
 - FFmpeg is the deterministic media inspection/conversion/assembly utility, subject to local verification.
 - ArtCraft remains the designated visual-crafting environment only for capabilities verified in its pinned installation.
 - AI video generators, including Google Flow and community video-generation MCP servers, are excluded from the production pipeline.
@@ -159,7 +162,7 @@ AURORA's Director role synthesises recommendations and resolves creative trade-o
 
 - No secrets in prompts, source control, manifests or normal logs.
 - No unrestricted shell, filesystem or SQL access for creative agents.
-- Blender scripts and external tool invocations run with scoped paths, timeouts, resource limits and isolated workspaces.
+- Native engine jobs and external tool invocations run with scoped paths, timeouts, resource limits and isolated workspaces. Any optional Blender scripts receive the same isolation.
 - Validate paths against traversal, symlinks and unexpected file types; do not trust provider filenames.
 - Download only from approved adapter destinations and verify checksum, media type, size and probe results.
 - Use least-privilege credentials and redact provider errors.
@@ -177,7 +180,7 @@ AURORA produces versioned Movie Studio artefacts:
 - shot list and structured shot cards;
 - storyboard/animatic plan where supported;
 - method allocation and production plan;
-- asset-creation briefs and Blender scene/rig/animation/render task/script briefs;
+- asset-creation briefs and native-engine scene/rig/animation/render task briefs and optional DCC task briefs;
 - continuity constraints and dependency reports;
 - take review notes and select recommendations;
 - editorial handoff and QC findings.
@@ -191,7 +194,7 @@ AURORA is not operational merely because this document or skill exists. The impl
 1. A supplied approved screenplay becomes a scene breakdown and structured shot plan without altering locked dialogue.
 2. The shot schema links to versioned characters, props, environments, rigs, animation actions and render settings; it contains no AI-video production mode.
 3. A complete character asset can be created/imported, cleaned, rigged, registered and reused across shots with stable identity.
-4. Blender can animate registered assets using approved actions, keyframes, procedural motion or simulation, then render a verified frame sequence and encoded video.
+4. The native C++ engine can animate registered assets using its verified animation capabilities and render a verified frame sequence and encoded video. Optional DCC tools may supplement this workflow but are not required for acceptance.
 5. A changed character/environment reference produces a dependency-impact report identifying affected assets, rigs, scenes and shots.
 6. An interrupted production resumes without duplicate render jobs or lost take history.
 7. Cost, rights, provenance and approval controls are enforced by Studio Core rather than prompt instructions alone.
