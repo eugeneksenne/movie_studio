@@ -48,5 +48,8 @@ Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQ
 
 A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
 
-| ../architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md | Specialist routing, shot production records, asset identity/versioning, independent review, continuity dependency graph, checkpoint/resume and acceptance tests |
-| ../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md | Operational AURORA playbook for specialist handoffs, shot-to-render workflow, continuity, review and recovery |
+
+### Production direction and continuity
+
+- [../architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md](../architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md) — specialist routing, shot production records, asset identity/versioning, independent review, continuity dependency graph, checkpoint/resume and acceptance tests.
+- [../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md](../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md) — operational AURORA playbook for specialist handoffs, shot-to-render workflow, continuity, review and recovery.
