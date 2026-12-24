@@ -9,16 +9,19 @@ The project owner reports that WorkBuddy used the Movie Studio workflow to creat
 
 The current `eugeneksenne/movie_studio` GitHub tree, however, contains documentation and AURORA directing instructions only. The inspected `main` tree has no C/C++ source files, build-system files, engine executable, native engine adapter, or generated video artifact. Therefore, this repository snapshot does not yet provide enough evidence to identify the implementation that produced the video. This is a repository observation, not a claim that the engine does not exist elsewhere.
 
+The upstream `petergpt/cpp-3d-styles` repository has now been reviewed as a reference library. Its C++ style studies and longer films provide useful examples for look development, camera, lighting, materials, procedural scenes, motion, sound and shot-level production. It is not a replacement for Movie Studio's engine and its sample renderers are not assumed to be a general-purpose production engine.
+
 ## Non-negotiable principles
 
-1. Preserve and improve the working C++ engine; do not replace it merely to adopt a familiar DCC tool.
+1. Preserve and improve the working C++ engine; do not replace it merely to adopt a familiar DCC tool or sample renderer.
 2. Do not rewrite working renderer, animation or scene systems without a measured technical reason, a migration plan and approval.
 3. Python is the preferred orchestration/control plane; it must call the native engine through a verified interface rather than duplicate rendering.
 4. Blender and other DCC tools are optional complementary tools. Use them only for verified capabilities that materially improve a workflow.
-5. No AI video generators. Finished footage must be rendered from registered production assets animated by the production engine.
-6. Studio Core remains authoritative for projects, assets, versions, jobs, approvals, budgets, provenance and audit.
-7. AURORA directs creative intent and shot execution but cannot claim an engine capability until it has been verified.
-8. Human producer/director retains final creative authority.
+5. The C++ 3D Styles repository is reference material first. Adapt selected techniques to Movie Studio's native engine; do not import the full catalogue or media library into the production repository.
+6. No AI video generators. Finished footage must be rendered from registered production assets animated by the production engine.
+7. Studio Core remains authoritative for projects, assets, versions, jobs, approvals, budgets, provenance and audit.
+8. AURORA directs creative intent and shot execution but cannot claim an engine capability until it has been verified.
+9. Human producer/director retains final creative authority.
 
 ## Phase 0 — locate and reproduce the successful workflow
 
@@ -55,12 +58,27 @@ Audit the implementation for:
 
 For every item, record one of: verified implemented, partially implemented, not implemented, or not yet inspected. Attach code/test/render evidence.
 
+## C++ 3D Styles reference integration
+
+Use the reviewed upstream repository to accelerate technique discovery and visual problem solving, not to replace Movie Studio's engine.
+
+- Search by the visual or technical problem in the shot; return at most three distinct candidate looks.
+- Inspect only the chosen recipe and relevant C++ source entry points.
+- Extract the transferable principle—such as camera path, lighting relationship, material response, procedural pattern, animation timing or optical effect.
+- Port it into Movie Studio's native engine conventions. Do not assume upstream APIs, renderer architecture, build scripts or dependencies exist in Movie Studio.
+- Prove the adaptation with a matched A/B render and motion review; measure render time, memory, stability and image quality.
+- Record upstream repository commit, recipe/source paths, modifications, dependency licences and the required MIT notice when copying or adapting substantial portions.
+- Do not treat third-party footage, audio, trademarks or likenesses shown in upstream examples as cleared assets. The upstream MIT grant explicitly excludes certain third-party material.
+- Keep the large offline catalogue/media package external. Import only a small, approved, licence-cleared technique or code module when there is a demonstrated need.
+
+The detailed workflow and acceptance rules are in [C++ 3D Styles Integration](CPP_3D_STYLES_INTEGRATION.md) and the [AURORA playbook](../../agents/aurora/references/CPP_3D_STYLES_PLAYBOOK.md).
+
 ## Evolution sequence
 
 1. Reproduce the existing short video unchanged.
 2. Establish baseline visual, runtime and resource measurements.
 3. Fix reliability, determinism, diagnostics and asset/scene serialization gaps first.
-4. Improve the highest-impact visual/rendering limitations demonstrated by evidence.
+4. Use selected C++ 3D Styles references to test and improve the highest-impact camera, lighting, material, procedural-scene and animation limitations demonstrated by evidence.
 5. Expand animation capabilities (character rigs, deformation, facial performance, motion systems and simulation) according to the actual gaps.
 6. Add a versioned native-engine adapter and Studio Core job/asset registration.
 7. Connect AURORA shot plans to engine capabilities through typed schemas and capability discovery.
@@ -73,6 +91,7 @@ For every item, record one of: verified implemented, partially implemented, not 
 - The engine reports its version/build identity and verified capabilities.
 - A scene job is resumable and produces traceable outputs without overwriting prior takes.
 - Registered assets and scene inputs are versioned and checksummed.
+- Adapted style techniques have source/licence records, matched baseline tests and motion-review evidence.
 - Rendered frames and encoded footage pass media integrity checks.
 - AURORA can direct only supported operations and receives explicit capability errors for unsupported ones.
 - A complete pilot demonstrates visual quality, animation continuity, audio sync, recovery and human review.
@@ -80,4 +99,4 @@ For every item, record one of: verified implemented, partially implemented, not 
 
 ## Current audit conclusion
 
-The documentation has been corrected to make the native C++ engine the primary evolution target. No C++ engine source was changed because none is present in the inspected repository tree. The next implementation step depends on locating the source/workspace and output artifact used by WorkBuddy.
+The documentation now identifies the native C++ engine as the primary evolution target and C++ 3D Styles as a curated technique/reference source. No C++ engine source was changed because none is present in the inspected Movie Studio repository tree. The next implementation step depends on locating the source/workspace and output artifact used by WorkBuddy. The upstream styles repository has not been copied wholesale or built as part of Movie Studio.
