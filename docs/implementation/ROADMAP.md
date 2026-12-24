@@ -66,30 +66,30 @@
 
 **Exit criteria:** Approved concept to locked screenplay, visual bible and shot-level production plan.
 
-## Phase 4 — Generation pipeline
+## Phase 4 — Asset creation and registration
 
-- [ ] Define provider-neutral image/video/voice/audio job schemas.
-- [ ] Implement capability and model discovery with versioned snapshots.
-- [ ] Implement one image provider adapter.
-- [ ] Implement one video provider adapter.
-- [ ] Add batch approvals, budget reservations, asynchronous status, retry, cancellation and cost reconciliation.
-- [ ] Implement prompt versioning, task logging and verified downloads.
-- [ ] Implement take registration, comparison and active-take selection.
-- [ ] Add reference-asset mapping and continuity review.
+- [ ] Define asset-generation job schemas for still images, textures and source geometry only; explicitly exclude AI video generation.
+- [ ] Implement capability discovery and versioned tool/model snapshots for approved asset tools.
+- [ ] Implement asset brief/prompt versioning, batch approvals, budget reservations, asynchronous status and cost reconciliation.
+- [ ] Implement secure asset retrieval, validation, cleanup/import and provenance registration.
+- [ ] Implement geometry, topology, scale, UV/material and rig-readiness checks appropriate to each asset type.
+- [ ] Register immutable character, prop, environment, texture and material versions with reference lineage.
+- [ ] Add asset comparison, approval and dependency-impact reporting.
 
-**Exit criteria:** An approved shot produces traceable takes with exact reference lineage, verified media, one selected take per cut, and no duplicated active jobs.
+**Exit criteria:** Approved source assets are retrieved, validated, prepared, registered and reusable in Blender. No generated video is accepted into the production pipeline.
 
-## Phase 5 — Animation, voice and post-production
+## Phase 5 — Animation, rendering, voice and post-production
 
-- [ ] Implement Blender capability assessment and adapter.
-- [ ] Implement voice and audio adapters.
-- [ ] Implement FFmpeg media inspection and assembly.
-- [ ] Implement shot-to-scene and scene-to-sequence assembly.
-- [ ] Implement dialogue, ambience, effects and music mix workflows.
-- [ ] Implement captions/subtitles.
-- [ ] Implement review render and master validation.
+- [ ] Implement Blender capability assessment and secure adapter.
+- [ ] Implement character rigging, deformation validation and reusable animation-action workflows.
+- [ ] Implement keyframe, procedural animation, constraints, simulation and approved motion-retargeting workflows.
+- [ ] Implement camera, lighting, scene staging and shot rendering.
+- [ ] Render verified image sequences and encode footage through FFmpeg or an approved equivalent.
+- [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.
+- [ ] Implement shot-to-scene and scene-to-sequence assembly, captions/subtitles and review masters.
+- [ ] Validate frame integrity, frame rate, resolution, colour and audio synchronisation.
 
-**Exit criteria:** A complete scene can be assembled from approved shots and audio into a verified review export.
+**Exit criteria:** A complete scene is animated from registered assets in Blender, rendered to verified frames and assembled into a review export. No AI video generation is used.
 
 ## Phase 6 — Quality and distribution
 
@@ -103,10 +103,9 @@
 
 ## Phase 7 — Pilot and scale
 
-- [ ] Produce a 3–5 minute live-action-style pilot.
-- [ ] Produce a 3–5 minute animated pilot.
-- [ ] Validate repeatable character continuity.
-- [ ] Validate provider failure recovery and backup restoration.
+- [ ] Produce a 3–5 minute asset-based animated pilot rendered from Blender scenes.
+- [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.
+- [ ] Validate render interruption recovery, asset version recovery and backup restoration.
 - [ ] Add series and feature-film scale profiles.
 - [ ] Measure generation cost, production time and quality.
 
@@ -124,11 +123,11 @@
 
 AURORA is an integrated capability, not a separate application. Its design and reusable Codex skill are documented, but runtime implementation remains pending.
 
-- **Phase 0:** validate Python/Blender compatibility, WorkBuddy invocation, workstation/cloud boundaries and pinned tool/provider capabilities. C++ is optional and requires profiling evidence.
-- **Phase 2:** implement verified Blender and AI-provider adapter paths with isolated execution, capability discovery and registered output verification.
-- **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, method allocation and continuity/dependency analysis.
-- **Phase 4:** connect approved AI generation batches, prompt/reference versioning, asynchronous reconciliation and take registration.
-- **Phase 5:** demonstrate deterministic 3D, AI-generated and hybrid sequence assembly with sound and editorial handoff.
-- **Phase 7:** complete separate 3D and AI/hybrid pilots and validate cross-method character continuity.
+- **Phase 0:** validate Python/Blender compatibility, WorkBuddy invocation, workstation/cloud boundaries and pinned asset-tool capabilities. C++ is optional and requires profiling evidence.
+- **Phase 2:** implement verified Blender adapter paths with isolated execution, capability discovery and registered asset/render verification.
+- **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, asset planning and continuity/dependency analysis.
+- **Phase 4:** connect approved source-asset creation/import, cleanup, rig-readiness, versioning and registration. Do not integrate AI video generators.
+- **Phase 5:** demonstrate complete Blender asset-to-animation-to-render workflows with sound and editorial handoff.
+- **Phase 7:** complete an asset-based animated pilot and validate reusable character rigs and continuity across scenes.
 
 No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md.
