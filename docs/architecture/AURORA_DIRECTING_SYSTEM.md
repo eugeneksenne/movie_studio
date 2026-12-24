@@ -227,3 +227,22 @@ For a project explicitly using a 25-minute episode profile, the reference timing
 ### Review and acceptance
 
 A contact sheet is insufficient for motion, performance, lip-sync, sound or edit-rhythm acceptance. Every sequence must be watched in motion with sound. Score story, acting, composition, continuity, lighting, motion and technical integrity from 1–5; scores below 4 require revision or a documented human-approved exception. Attach timecode/frame evidence, severity, confidence and the smallest practical correction. Numeric scores do not override critical defects or human judgement.
+
+
+## 14. Production direction and continuity layer
+
+Movie Studio adopts a structured production-direction layer informed by workflow patterns in external filmmaking systems, independently specified for this architecture. It adds no external video-generation dependency and does not replace the native C++ engine.
+
+### Department routing
+AURORA routes bounded work to the minimum relevant logical roles: Story/Screenplay, Character/Performance, Art/Assets, Cinematography, Animation Direction, Environment/Lighting, Sound, Editorial and independent Continuity/QC. Each handoff carries exact source versions, scope, exclusions, dependencies, output contract, budget/permission boundary and correlation ID. AURORA synthesises recommendations; Studio Core remains authoritative. Conflicting advice affecting locked creative choices is surfaced for human direction.
+
+### Production records
+Use stable Project → Production/Episode → Sequence → Scene → Shot → Take/Render identities. Each shot receives a versioned production record linking dramatic intent, screenplay version, cast and immutable appearance/rig versions, geography, camera, action, animation, environment/lighting, sound, render configuration, dependencies, acceptance criteria and provenance. Human-readable creative intent is distinct from the validated execution subset consumed by the C++ engine adapter. Unknown or unsupported capabilities remain explicit and block execution when required.
+
+### Identity, continuity and impact
+Asset identity, design/appearance variant and immutable version are separate concepts. Apply this to characters, props, environments, rigs, materials, textures, animation actions and audio. Studio Core maintains dependency edges from screenplay and assets through shots, takes, sequences and edits. A changed source produces a transitive impact report; old versions remain intact and only the smallest safe affected unit is rebuilt.
+
+### Review and checkpoints
+Authoring preflight is not independent acceptance. Review findings cite exact versions and frame/timecode evidence, expected versus observed result, severity, confidence, correction and retest criteria. AURORA cannot approve its own work; configured human gates are enforced by Studio Core. Checkpoints reference authoritative records and capture active versions, accepted outputs, in-flight idempotent jobs, approvals, budget reservations, continuity findings and next task. Resume reconciles job state and checksums before dispatch to prevent duplicate work.
+
+The detailed contracts, lifecycle, approval gates, continuity graph, checkpoint contents and acceptance tests are specified in [Production Direction and Continuity](PRODUCTION_DIRECTION_AND_CONTINUITY.md), with operational guidance in [AURORA's playbook](../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md). This remains a designed capability until implementation and end-to-end tests demonstrate it.
