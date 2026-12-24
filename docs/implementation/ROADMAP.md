@@ -82,6 +82,7 @@
 - [ ] Evaluate Just Add Z on one approved character as an optional source-mesh/rig preparation tool; record exact upstream commit, selected component licences, GPU/resource profile and native C++ import results. No adoption before the Phase 5 round-trip pilot passes.
 - [ ] Register immutable character, prop, environment, texture and material versions with reference lineage.
 - [ ] Add asset comparison, approval and dependency-impact reporting.
+- [ ] Evaluate Code Frames Anime Scenes on one approved stylised landscape shot; pin the upstream commit and Remotion toolchain, assess visual fit, deterministic repeatability, output/compositing requirements and render cost. Keep it optional and isolated from the C++ runtime.
 
 **Exit criteria:** Approved source assets are retrieved, validated, prepared, registered and reusable by the native C++ engine; optional DCC handoffs are separately tested. No generated video is accepted into the production pipeline.
 
@@ -93,6 +94,7 @@
 - [ ] If the Just Add Z pilot passes, implement a staged, file-oriented character/animation import adapter with Studio Core provenance, checksums, licence manifest and native-engine round-trip validation.
 - [ ] Implement keyframe, procedural animation, constraints, simulation and approved motion-retargeting workflows.
 - [ ] Implement camera, lighting, scene staging and shot rendering.
+- [ ] If the Code Frames pilot passes, decide per shot whether to use an isolated 2D/2.5D Remotion adapter or port only its wind/parallax/environment techniques into native C++; do not introduce an assumed alpha/depth interchange contract.
 - [ ] Evaluate and port selected C++ 3D Styles techniques into native engine modules; require matched A/B renders, motion review, performance measurements and licence/provenance records before acceptance.
 - [ ] Render verified image sequences and encode footage through FFmpeg or an approved equivalent.
 - [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.
@@ -140,7 +142,7 @@ AURORA is an integrated capability, not a separate application. Its design and r
 - **Phase 2:** implement verified native C++ engine adapter paths with isolated execution, capability discovery and registered asset/render verification; add optional Blender/DCC adapter only where justified.
 - **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, asset planning and continuity/dependency analysis.
 - **Phase 4:** connect approved source-asset creation/import, cleanup, rig-readiness, versioning and registration. Do not integrate AI video generators.
-- **Phase 5:** demonstrate complete native C++ asset-to-animation-to-render workflows with sound and editorial handoff; adapt selected C++ 3D Styles techniques only through matched native-engine tests and provenance tracking; use Just Add Z only as an optional character preparation/motion intake tool after a successful native-engine interchange pilot.
+- **Phase 5:** demonstrate complete native C++ asset-to-animation-to-render workflows with sound and editorial handoff; adapt selected C++ 3D Styles techniques only through matched native-engine tests and provenance tracking; use Just Add Z only as an optional character preparation/motion intake tool after a successful native-engine interchange pilot; use Code Frames only as an optional painterly environment path or technique reference after a reproducible shot pilot.
 - **Phase 7:** complete an asset-based animated pilot and validate reusable character rigs and continuity across scenes.
 
 No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md and docs/architecture/CPP_3D_STYLES_INTEGRATION.md.
