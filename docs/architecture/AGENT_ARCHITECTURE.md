@@ -81,3 +81,7 @@ Human approval is required for:
 - Any publishing action.
 
 Routine technical work can proceed under previously approved instructions and spending limits.
+
+## AURORA integration
+
+AURORA is a bounded Director capability invoked by WorkBuddy, not a second orchestrator. It synthesises the Story Director, Character/Performance Director, Art Director, Cinematographer, Animation Director, Lighting Director, Sound Director, Editor and Continuity/QC roles. It supports 3D, AI-generated and hybrid shot methods, and returns structured, versioned directing artefacts. Blender and generation providers remain replaceable adapters. See [AURORA Directing System](AURORA_DIRECTING_SYSTEM.md) and the reusable skill at [agents/aurora/SKILL.md](../../agents/aurora/SKILL.md).
