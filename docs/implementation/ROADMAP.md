@@ -85,7 +85,7 @@
 - [ ] Implement keyframe, procedural animation, constraints, simulation and approved motion-retargeting workflows.
 - [ ] Implement camera, lighting, scene staging and shot rendering.
 - [ ] Render verified image sequences and encode footage through FFmpeg or an approved equivalent.
-- [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.
+- [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.\n- [ ] Integrate optional Rhubarb Lip Sync only after installation, version, rig-control mapping and output quality are verified.
 - [ ] Implement shot-to-scene and scene-to-sequence assembly, captions/subtitles and review masters.
 - [ ] Validate frame integrity, frame rate, resolution, colour and audio synchronisation.
 
@@ -104,7 +104,7 @@
 ## Phase 7 — Pilot and scale
 
 - [ ] Produce a 3–5 minute asset-based animated pilot rendered from Blender scenes.
-- [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.
+- [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.\n- [ ] Review every pilot sequence in motion with sound; contact sheets alone do not satisfy acceptance.\n- [ ] Apply the 1–5 story, acting, composition, continuity, lighting, motion and technical rubric; resolve every score below 4 or record a human-approved exception.
 - [ ] Validate render interruption recovery, asset version recovery and backup restoration.
 - [ ] Add series and feature-film scale profiles.
 - [ ] Measure generation cost, production time and quality.
