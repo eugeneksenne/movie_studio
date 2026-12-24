@@ -87,6 +87,16 @@ The upstream offers AI video/effect-video features; these are explicitly exclude
 
 The integration spec and AURORA workflow are [Just Add Z Integration](JUST_ADD_Z_INTEGRATION.md) and [Just Add Z Character Pipeline](../../agents/aurora/references/JUST_ADD_Z_CHARACTER_PIPELINE.md).
 
+## Code Frames Anime Scenes environment-art evaluation
+
+The upstream [code-frames/codeframes-anime-scenes](https://github.com/code-frames/codeframes-anime-scenes) repository was reviewed at commit `7e59cefd1a16e7b5cf2521367f014e96ebb88dc1`. It is a TypeScript/React/Remotion Canvas 2D system for painterly anime landscapes, including procedural tree species, grass, shrubs, clouds, fences, poles, parallax and a shared gust/wind field. Its code draws frames without AI images, stock footage or downloaded textures.
+
+It is a useful specialist source for stylised background/establishing shots and environmental-motion techniques, but it is not a 3D engine. It does not establish character rigging, 3D scene geometry, volumetric lighting or native C++ interoperability. Any separate Remotion render path must remain optional and isolated; validate frame determinism, module-level cache behaviour, output colour/alpha, concurrency, memory and render time before depending on it. Do not assume transparent plates, depth maps or camera interchange.
+
+Prefer extracting specific wind, parallax, species-response and painterly composition techniques into the native C++ engine for 3D production shots. Retain MIT notices when copying or substantially adapting code. No AI video, AI images or stock footage may be introduced as a fallback.
+
+See [Code Frames Anime Scenes Integration](CODE_FRAMES_ANIME_SCENES_INTEGRATION.md) and the [AURORA playbook](../../agents/aurora/references/CODE_FRAMES_ANIME_SCENES_PLAYBOOK.md).
+
 ## Evolution sequence
 
 1. Reproduce the existing short video unchanged.
