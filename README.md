@@ -77,3 +77,8 @@ Start with [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Spe
 ## Development approach
 
 Implement in small, verifiable increments on the existing main branch. Prefer documented interfaces and provider APIs over brittle UI automation. Do not add CI workflows or deploy services without an explicit implementation decision. Never add credentials, generated media, private scripts, or licensed model files to Git.
+
+
+## AURORA — Cinematic Animation Director
+
+AURORA is the integrated directing intelligence for both deterministic 3D animation and AI-generated cinematic animation. It works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. It directs shot-by-shot across 3D, AI-generated and hybrid methods. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md) and the reusable [Codex skill](agents/aurora/SKILL.md).
