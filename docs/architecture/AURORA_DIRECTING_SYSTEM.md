@@ -199,3 +199,28 @@ AURORA is not operational merely because this document or skill exists. The impl
 9. An approved scene can be handed to editorial and exported with technical QC evidence.
 
 Until these tests pass, AURORA remains a designed capability, not a functioning animation director.
+
+## 13. Expanded directing, animation and review playbooks
+
+The reusable Codex skill is supported by maintained playbooks under `agents/aurora/references/`:
+
+- `DIRECTOR_GUIDE.md`: dramatic intent, shot grammar, lens and camera movement rationale, screen geography, performance direction and a structured shot-card template.
+- `EPISODE_BLUEPRINTS.md`: an optional 25-minute episodic structure, A/B-plot convergence, sequence planning, runtime validation and production-economy guidance.
+- `ANIMATION_AND_LIP_SYNC.md`: asset-readiness checks, blocking-to-polish workflow, rig/deformation tests, dialogue cue mapping and motion continuity.
+- `REVIEW_AND_QC.md`: evidence-based 1–5 review rubric, technical defect checklist, sequence acceptance and delivery verification.
+
+### Directing requirements
+
+Each shot must state what the audience should notice, feel or understand, whose point of view controls the moment, what changes during the shot and why the chosen camera/performance approach serves that beat. Shot-size and lens guidance are creative starting points, not fixed rules. Camera movement must have a story purpose. Two-character compositions must define screen positions, eyelines and axis relationships. Screen direction and the 180-degree axis remain continuity constraints unless a motivated crossing is deliberately staged.
+
+### Animation and dialogue requirements
+
+Animation proceeds from key poses through breakdowns, timing/spacing and polish. Review readable silhouettes, anticipation, arcs, weight, overlap, follow-through, eye-leading-head behaviour, thinking pauses, distinct character rhythms and grounded contact. A static mesh is not an animation-ready character. Lip-sync automation is optional and capability-checked; Rhubarb output must be mapped to the actual rig controls and manually reviewed against the locked dialogue audio. No lip-sync capability may be claimed when the required facial controls are absent.
+
+### Episodic structure profile
+
+For a project explicitly using a 25-minute episode profile, the reference timing is cold open (0–2), Act 1 (2–8), Act 2a (8–13), Act 2b (13–19), Act 3 (19–24) and tag (24–25). A/B-plot convergence is encouraged where it serves the story. A planning estimate of 15–25 sequences and 300–450 shots is optional, not a quota. Runtime is validated from the animatic/edit, not shot count.
+
+### Review and acceptance
+
+A contact sheet is insufficient for motion, performance, lip-sync, sound or edit-rhythm acceptance. Every sequence must be watched in motion with sound. Score story, acting, composition, continuity, lighting, motion and technical integrity from 1–5; scores below 4 require revision or a documented human-approved exception. Attach timecode/frame evidence, severity, confidence and the smallest practical correction. Numeric scores do not override critical defects or human judgement.
