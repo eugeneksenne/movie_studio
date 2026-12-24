@@ -18,8 +18,19 @@ Status: Baseline implementation specification set. Implementation is not implied
 | OPERATIONS_SPECIFICATION.md | Environments, deployment, backup, restore and observability |
 | TESTING_ACCEPTANCE_SPECIFICATION.md | Test layers, invariants and phase acceptance |
 
-| AURORA_DIRECTING_SYSTEM.md (architecture) | Asset-based animation directing, native C++ scene production and rendering; optional DCC |
-| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |\n| agents/aurora/references/DIRECTOR_GUIDE.md | Shot grammar, cinematography, performance and shot-card template |\n| agents/aurora/references/EPISODE_BLUEPRINTS.md | 25-minute episode profile, sequence planning and runtime validation |\n| agents/aurora/references/ANIMATION_AND_LIP_SYNC.md | Asset readiness, animation workflow, rig checks and dialogue sync |\n| agents/aurora/references/REVIEW_AND_QC.md | Evidence-based creative/technical review and delivery QC |
+## Architecture and directing references
+
+| Reference | Scope |
+|---|---|
+| ../architecture/AURORA_DIRECTING_SYSTEM.md | Asset-based animation directing, native C++ scene production and rendering; optional DCC |
+| ../architecture/ENGINE_EVOLUTION_DECISION.md | Preserve and evolve the working native C++ animation engine |
+| ../architecture/CPP_3D_STYLES_INTEGRATION.md | Selective, licence-aware use of external C++ style/shot references |
+| ../../agents/aurora/SKILL.md | Reusable AURORA directing skill and operating constitution |
+| ../../agents/aurora/references/DIRECTOR_GUIDE.md | Shot grammar, cinematography, performance and shot-card template |
+| ../../agents/aurora/references/EPISODE_BLUEPRINTS.md | Episode structure, sequence planning and runtime validation |
+| ../../agents/aurora/references/ANIMATION_AND_LIP_SYNC.md | Asset readiness, animation workflow, rig checks and dialogue sync |
+| ../../agents/aurora/references/REVIEW_AND_QC.md | Evidence-based creative/technical review and delivery QC |
+| ../../agents/aurora/references/CPP_3D_STYLES_PLAYBOOK.md | AURORA workflow for discovering, adapting and validating C++ style techniques |
 
 ## Authority
 
@@ -32,6 +43,3 @@ Conflicts must be surfaced and resolved; never silently choose the more permissi
 Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial asset-creation tools, native C++ engine source/build/runtime and optional pinned DCC versions, storage vendor, and UI technology remain open. AI video-generation providers are explicitly out of scope. No API, model ID, price, credential, or native tool capability may be invented.
 
 A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
-
-| AURORA_DIRECTING_SYSTEM.md (architecture) | Dual-mode 3D, AI-generated and hybrid cinematic directing |
-| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |
