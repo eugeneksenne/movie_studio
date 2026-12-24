@@ -25,12 +25,14 @@ Status: Baseline implementation specification set. Implementation is not implied
 | ../architecture/AURORA_DIRECTING_SYSTEM.md | Asset-based animation directing, native C++ scene production and rendering; optional DCC |
 | ../architecture/ENGINE_EVOLUTION_DECISION.md | Preserve and evolve the working native C++ animation engine |
 | ../architecture/CPP_3D_STYLES_INTEGRATION.md | Selective, licence-aware use of external C++ style/shot references |
+| ../architecture/JUST_ADD_Z_INTEGRATION.md | Optional character preparation, rigging, motion diagnostics and native-engine asset handoff |
 | ../../agents/aurora/SKILL.md | Reusable AURORA directing skill and operating constitution |
 | ../../agents/aurora/references/DIRECTOR_GUIDE.md | Shot grammar, cinematography, performance and shot-card template |
 | ../../agents/aurora/references/EPISODE_BLUEPRINTS.md | Episode structure, sequence planning and runtime validation |
 | ../../agents/aurora/references/ANIMATION_AND_LIP_SYNC.md | Asset readiness, animation workflow, rig checks and dialogue sync |
 | ../../agents/aurora/references/REVIEW_AND_QC.md | Evidence-based creative/technical review and delivery QC |
 | ../../agents/aurora/references/CPP_3D_STYLES_PLAYBOOK.md | AURORA workflow for discovering, adapting and validating C++ style techniques |
+| ../../agents/aurora/references/JUST_ADD_Z_CHARACTER_PIPELINE.md | AURORA workflow for optional character modelling, rigging, retargeting and motion QC |
 
 ## Authority
 
