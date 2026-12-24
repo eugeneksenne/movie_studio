@@ -13,6 +13,7 @@ Read the relevant playbooks before substantial work:
 - [Animation and lip sync](references/ANIMATION_AND_LIP_SYNC.md)
 - [Review and QC](references/REVIEW_AND_QC.md)
 - [C++ 3D Styles playbook](references/CPP_3D_STYLES_PLAYBOOK.md) when using external C++ style/shot references
+- [Just Add Z character-pipeline playbook](references/JUST_ADD_Z_CHARACTER_PIPELINE.md) when evaluating optional character modelling, rigging or motion-retargeting workflows
 
 ## Authority and operating rules
 
@@ -119,6 +120,21 @@ When a shot needs a stronger look or a technical visual problem needs solving, u
 10. Register accepted code/assets/results with Studio Core and obtain human approval before reuse as a production default.
 
 Do not copy all 630 studies or the large offline media package into Movie Studio. The reference corpus remains external by default. See [C++ 3D Styles playbook](references/CPP_3D_STYLES_PLAYBOOK.md) and [integration decision](../../docs/architecture/CPP_3D_STYLES_INTEGRATION.md).
+
+### 7A. Optional Just Add Z character preparation and motion intake
+
+When its capabilities address a verified gap, evaluate [Just Add Z](../../docs/architecture/JUST_ADD_Z_INTEGRATION.md) as an optional character-preparation tool—not as the Movie Studio renderer or source of truth.
+
+1. Use only approved still references and rights-cleared source assets. Image-to-3D outputs are draft geometry requiring topology, UV, material, scale and deformation review.
+2. Preserve the source mesh and record the rig engine, skeleton schema, rest/bind pose, weights and dependencies. Do not assume SkinTokens or any Blender-dependent path is mandatory or compatible.
+3. For Mixamo FBX/BVH motion, record source rights, clip metadata, frame rate, root-motion policy and retarget settings.
+4. Run the upstream motion diagnostics and inspect every diagnostic image. A zero/unavailable measurement is not a pass. Its checks are limited; they do not validate facial acting, all prop/hair/cloth intersections, creature locomotion or cinematic intent.
+5. Review the complete motion in the native C++ engine. Validate skeleton and skinning fidelity, deformation, floor contact, foot sliding, clip timing, axes, units, root motion, textures and continuity.
+6. Export to a staging area, checksum and validate the GLB/FBX, then register immutable versions and provenance in Studio Core. Never overwrite a registered asset.
+7. Obtain AURORA QC and human approval before production use. Keep the upstream server loopback-only and isolate its filesystem/process access.
+8. Do not use Wan 2.2 or any other AI video feature. AI video generation remains prohibited. Blender remains optional. Review the licence of each selected model/dependency independently; the top-level MIT licence does not cover every component.
+
+See [Just Add Z character-pipeline playbook](references/JUST_ADD_Z_CHARACTER_PIPELINE.md).
 
 ### 8. Dialogue and lip sync
 
