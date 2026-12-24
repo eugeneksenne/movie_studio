@@ -73,7 +73,7 @@ The implementation specification pack is indexed in [docs/specifications](docs/s
 
 **Repository status: documentation and production-planning baseline; engine integration not yet verified here.** The user reports that WorkBuddy has already produced a short 3D animation using a C++-based workflow. The current Git tree contains no C/C++ source, build files, executable, engine adapter or generated video artifact, so the implementation that produced it must be located and audited before the repository can claim it is reproducible or production-ready. Do not describe the C++ engine as absent from the user's wider environment; only its implementation is absent from this repository snapshot. The native engine is the primary evolution target; Blender is optional.
 
-Start with [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Specification Index](docs/specifications/README.md), [Master Production Pipeline](docs/production/MASTER_PRODUCTION_PIPELINE.md), [WorkBuddy Operating Model](docs/architecture/WORKBUDDY_OPERATING_MODEL.md), and the [Implementation Roadmap](docs/implementation/ROADMAP.md).
+Start with the [Engine Evolution Decision](docs/architecture/ENGINE_EVOLUTION_DECISION.md), [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Specification Index](docs/specifications/README.md), [Master Production Pipeline](docs/production/MASTER_PRODUCTION_PIPELINE.md), [WorkBuddy Operating Model](docs/architecture/WORKBUDDY_OPERATING_MODEL.md), and the [Implementation Roadmap](docs/implementation/ROADMAP.md).
 
 ## Development approach
 
