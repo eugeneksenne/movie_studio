@@ -35,7 +35,7 @@ PostgreSQL metadata + asset registry
 Local working media / optional cloud object storage / backups
 ```
 
-WorkBuddy is the orchestration authority. ArtCraft is the primary visual-crafting environment, not the source of truth for project state. The database and versioned project manifests remain authoritative.
+WorkBuddy is the orchestration authority. The existing native C++ animation engine is the primary execution target, subject to source and runtime audit. ArtCraft and other DCC/asset tools are optional capability-checked tools, not sources of project state. The database and versioned project manifests remain authoritative.
 
 ## 3. Main components
 
@@ -51,8 +51,11 @@ Inspects the installed ArtCraft version and exposes only capabilities verified t
 ### Provider adapters
 Wrap image, video, voice, and audio services behind stable studio contracts. Each adapter declares capabilities, constraints, cost-estimation support, asynchronous job behaviour, and licence metadata requirements.
 
-### Blender Adapter
-Supports scripted 3D scene preparation, assets, rigging, animation, rendering, and export where the installed Blender version and project permit it.
+### Native C++ Animation Engine Adapter
+Wraps the existing C++ workflow reported to have produced a short 3D animation through WorkBuddy. The adapter must be based on the actual source and executable workflow, not assumptions. It exposes only verified operations and records engine build identity, inputs, settings, logs, resource use and output checksums.
+
+### Optional Blender / DCC Adapter
+Supports complementary modelling, rigging, animation, simulation, interchange or rendering workflows only where a pinned installation is verified and the task benefits from it. It is not a mandatory dependency.
 
 ### Post-production
 Uses deterministic tools such as FFmpeg for media inspection, conversion, assembly, audio processing, and rendering. Complex creative editing remains reviewable by a human editor.
@@ -92,7 +95,7 @@ Use a hybrid deployment:
 - Storage: local working cache plus independently backed-up media storage.
 - Database: PostgreSQL, local for initial development or managed hosting when remote access and reliability justify it.
 
-The system must not require local GPU video generation. It must remain usable on a modest laptop by delegating intensive work to remote providers.
+The system must not require AI video generation. The native C++ engine's actual hardware requirements must be measured during Phase 0; remote rendering is optional and must not be assumed.
 
 ## 7. Non-goals for the foundation milestone
 
@@ -108,7 +111,7 @@ The system must not require local GPU video generation. It must remain usable on
 | Decision | Choice |
 |---|---|
 | Controller | WorkBuddy |
-| Visual environment | ArtCraft through adapter |
+| Visual environment | Optional, capability-verified asset/DCC tools |
 | Integration | MCP |
 | Production state | PostgreSQL |
 | Media generation | Pluggable providers |
