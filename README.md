@@ -4,7 +4,7 @@ A hybrid AI-assisted film and animation production system for original short fil
 
 ## Vision
 
-AI Movie Studio is a production workspace in which the human creator remains the executive producer and final creative authority. WorkBuddy coordinates specialist roles and connected tools; ArtCraft is the primary visual-crafting environment; optional asset tools may assist with source images, textures or geometry; Blender creates the animation and rendered footage; voice/audio tools and FFmpeg support post-production.
+AI Movie Studio is a production workspace in which the human creator remains the executive producer and final creative authority. WorkBuddy coordinates specialist roles and connected tools. The studio's primary animation direction is to evolve the existing C++-based 3D animation/rendering workflow that has already produced a short video. The engine implementation and its reproducible build/artifact are not yet present in this repository, so its exact capabilities must be audited before they are declared operational. Blender is optional, not a mandatory dependency. ArtCraft and other verified tools may assist with source assets; voice/audio tools and FFmpeg may support post-production.
 
 The studio supports cinematic live-action-style productions, animation, and hybrid productions through one shared project, scene, shot, asset, approval, and continuity model.
 
@@ -12,11 +12,11 @@ The studio supports cinematic live-action-style productions, animation, and hybr
 
 - **Central controller:** WorkBuddy.
 - **Production state and policy:** Studio Core with PostgreSQL.
-- **Visual production environment:** Open-source ArtCraft, accessed through a capability-checked adapter.
+- **Visual production environment:** Capability-verified visual tools; ArtCraft is optional and must not be assumed operational.
 - **Integration:** MCP servers with explicit, versioned tool contracts.
 - **Source assets:** Optional, capability-verified asset-creation tools; no AI video-generation providers.
-- **Animation and footage:** Blender animates registered production assets and renders the final video.
-- **3D and animation:** Blender where appropriate.
+- **Animation and footage:** Existing C++-based animation/rendering workflow is the primary engine to audit and evolve; Blender or other DCC tools are optional adapters when they add measurable value.
+- **3D and animation:** Native C++ engine first; optional external tools only by validated capability.
 - **Post-production:** FFmpeg plus a human-review editing workflow.
 - **Media:** Local working storage with independent backup and optional cloud object storage.
 - **Publishing:** Manual. A human must explicitly approve and publish every release.
@@ -67,11 +67,11 @@ An original family fantasy-comedy feature film set in Wonderwild. The approved t
 
 ## Specification baseline
 
-The implementation specification pack is indexed in [docs/specifications](docs/specifications/README.md). It covers product requirements, domain model, PostgreSQL schema, Studio Core, approval/budget controls, asset storage, provider adapters, ArtCraft/Blender, WorkBuddy agents, workspace UX, security, operations, and testing/acceptance.
+The implementation specification pack is indexed in [docs/specifications](docs/specifications/README.md). It covers product requirements, domain model, PostgreSQL schema, Studio Core, approval/budget controls, asset storage, provider adapters, native C++ animation-engine integration, optional creative-tool adapters, WorkBuddy agents, workspace UX, security, operations, and testing/acceptance.
 
 ## Current status
 
-**Specification baseline created; implementation pending.** The repository defines the provider-neutral gated production pipeline and the detailed implementation contracts. No production service, database, MCP server, ArtCraft integration, or generation provider should be considered operational until implemented and tested.
+**Repository status: documentation and production-planning baseline; engine integration not yet verified here.** The user reports that WorkBuddy has already produced a short 3D animation using a C++-based workflow. The current Git tree contains no C/C++ source, build files, executable, engine adapter or generated video artifact, so the implementation that produced it must be located and audited before the repository can claim it is reproducible or production-ready. Do not describe the C++ engine as absent from the user's wider environment; only its implementation is absent from this repository snapshot. The native engine is the primary evolution target; Blender is optional.
 
 Start with [System Architecture](docs/architecture/SYSTEM_ARCHITECTURE.md), [Specification Index](docs/specifications/README.md), [Master Production Pipeline](docs/production/MASTER_PRODUCTION_PIPELINE.md), [WorkBuddy Operating Model](docs/architecture/WORKBUDDY_OPERATING_MODEL.md), and the [Implementation Roadmap](docs/implementation/ROADMAP.md).
 
@@ -82,4 +82,4 @@ Implement in small, verifiable increments on the existing main branch. Prefer do
 
 ## AURORA — Cinematic Animation Director
 
-AURORA is the integrated directing intelligence for asset-based animation. AI-assisted tools may create source assets such as concept images, textures or geometry, but finished footage is animated and rendered from registered production assets in Blender. AI video generators are explicitly excluded. AURORA works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md), the reusable [Codex skill](agents/aurora/SKILL.md), and its [director guide](agents/aurora/references/DIRECTOR_GUIDE.md), [episode blueprints](agents/aurora/references/EPISODE_BLUEPRINTS.md), [animation and lip-sync playbook](agents/aurora/references/ANIMATION_AND_LIP_SYNC.md), and [review/QC playbook](agents/aurora/references/REVIEW_AND_QC.md).
+AURORA is the integrated directing intelligence for asset-based animation. AI-assisted tools may create source assets such as concept images, textures or geometry, but finished footage is animated and rendered from registered production assets through the evolving native C++ engine; Blender is optional. AI video generators are explicitly excluded. AURORA works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md), the reusable [Codex skill](agents/aurora/SKILL.md), and its [director guide](agents/aurora/references/DIRECTOR_GUIDE.md), [episode blueprints](agents/aurora/references/EPISODE_BLUEPRINTS.md), [animation and lip-sync playbook](agents/aurora/references/ANIMATION_AND_LIP_SYNC.md), and [review/QC playbook](agents/aurora/references/REVIEW_AND_QC.md).
