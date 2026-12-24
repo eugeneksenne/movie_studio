@@ -47,3 +47,6 @@ Conflicts must be surfaced and resolved; never silently choose the more permissi
 Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial asset-creation tools, native C++ engine source/build/runtime and optional pinned DCC versions, storage vendor, and UI technology remain open. AI video-generation providers are explicitly out of scope. No API, model ID, price, credential, or native tool capability may be invented.
 
 A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
+
+| ../architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md | Specialist routing, shot production records, asset identity/versioning, independent review, continuity dependency graph, checkpoint/resume and acceptance tests |
+| ../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md | Operational AURORA playbook for specialist handoffs, shot-to-render workflow, continuity, review and recovery |
