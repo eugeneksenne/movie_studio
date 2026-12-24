@@ -18,7 +18,7 @@ Status: Baseline implementation specification set. Implementation is not implied
 | OPERATIONS_SPECIFICATION.md | Environments, deployment, backup, restore and observability |
 | TESTING_ACCEPTANCE_SPECIFICATION.md | Test layers, invariants and phase acceptance |
 
-| AURORA_DIRECTING_SYSTEM.md (architecture) | Dual-mode 3D, AI-generated and hybrid cinematic directing |
+| AURORA_DIRECTING_SYSTEM.md (architecture) | Asset-based animation directing, Blender scene production and rendering |
 | agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |
 
 ## Authority
@@ -29,7 +29,7 @@ Conflicts must be surfaced and resolved; never silently choose the more permissi
 
 ## Decisions still requiring environment validation
 
-Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial providers/models, pinned ArtCraft revision, storage vendor, and UI technology remain open. No API, model ID, price, credential, or native tool capability may be invented.
+Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial asset-creation tools, pinned ArtCraft/Blender versions, storage vendor, and UI technology remain open. AI video-generation providers are explicitly out of scope. No API, model ID, price, credential, or native tool capability may be invented.
 
 A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
 
