@@ -1,4 +1,4 @@
-# ArtCraft and Blender Integration Specification
+# ArtCraft, Blender and Asset-Based Animation Integration Specification
 
 Status: Assessment-first. No native capability is assumed until verified against a pinned installation.
 
@@ -18,7 +18,7 @@ Potential operations, only when verified: inspect installation/version; report c
 
 ## Blender integration
 
-Blender is optional for 3D assets, sets, rigging, animation, simulation and rendering. Inspect exact version/add-ons; validate project and dependencies; execute bounded scripts in an isolated project workspace; record script/version/inputs/settings/logs/outputs; enforce resource/time limits; verify exports. Do not execute arbitrary agent-generated scripts on the host without review and sandboxing.
+Blender is the primary animation and rendering engine. It is responsible for assembling approved assets into scenes, rigging characters, creating keyframed/procedural/simulated animation, directing cameras and lights, and rendering the final footage. Inspect exact version/add-ons; validate project and dependencies; execute bounded scripts in an isolated project workspace; record script/version/inputs/settings/logs/outputs; enforce resource/time limits; verify exports. Do not execute arbitrary agent-generated scripts on the host without review and sandboxing.
 
 ## Handoff and exit criteria
 
@@ -26,8 +26,8 @@ Each import/export is a Studio Core job with IDs, source/destination versions, t
 
 ## AURORA directing integration
 
-AURORA is the directing intelligence across deterministic 3D and AI-generated cinematic animation. It prepares creative direction, scene/shot plans, performance and camera briefs, continuity constraints and review notes. It does not own project state, assets, approvals, budgets, job state or provider credentials; these remain in Studio Core and adapters.
+AURORA directs asset-based cinematic animation. It plans the story, scenes, shots, characters, performance, camera, lighting, rigging, animation and editorial continuity. It does not own project state, assets, approvals, budgets, job state or credentials; these remain in Studio Core and adapters.
 
-Each shot declares its primary production method (3D, AI-generated or hybrid) and supporting methods. Blender is the primary deterministic 3D environment where appropriate; AI generation is accessed only through capability-verified provider adapters. AURORA may prepare tool instructions but cannot assume an API, CLI, MCP server or automation hook exists. Python is the preferred orchestration language; C++20 is optional only for measured performance bottlenecks.
+**Finished footage must be rendered from approved animated production assets. AI video generators are explicitly excluded.** AI-assisted tools may optionally create source images, textures or geometry, but these are asset inputs only. They must be inspected, prepared, rigged/textured as appropriate, versioned and registered before use. Blender is the primary environment for animation and final rendering. Python is the preferred orchestration language; C++20 is optional only for measured performance bottlenecks.
 
-See [AURORA Directing System](../architecture/AURORA_DIRECTING_SYSTEM.md) and [Codex skill](../../agents/aurora/SKILL.md). The AURORA workflow must retain the human approval gates, asset verification, security controls and handoff requirements defined above.
+AURORA must validate rendered image sequences and encoded video, including frame count, frame rate, resolution, colour, missing/duplicate frames and audio synchronisation. See [AURORA Directing System](../architecture/AURORA_DIRECTING_SYSTEM.md) and [Codex skill](../../agents/aurora/SKILL.md).
