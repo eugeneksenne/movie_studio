@@ -4,7 +4,7 @@ A hybrid AI-assisted film and animation production system for original short fil
 
 ## Vision
 
-AI Movie Studio is a production workspace in which the human creator remains the executive producer and final creative authority. WorkBuddy coordinates specialist roles and connected tools; ArtCraft is the primary visual-crafting environment; pluggable providers perform image, video, voice, and audio generation; Blender and FFmpeg support 3D and post-production workflows.
+AI Movie Studio is a production workspace in which the human creator remains the executive producer and final creative authority. WorkBuddy coordinates specialist roles and connected tools; ArtCraft is the primary visual-crafting environment; optional asset tools may assist with source images, textures or geometry; Blender creates the animation and rendered footage; voice/audio tools and FFmpeg support post-production.
 
 The studio supports cinematic live-action-style productions, animation, and hybrid productions through one shared project, scene, shot, asset, approval, and continuity model.
 
@@ -14,7 +14,8 @@ The studio supports cinematic live-action-style productions, animation, and hybr
 - **Production state and policy:** Studio Core with PostgreSQL.
 - **Visual production environment:** Open-source ArtCraft, accessed through a capability-checked adapter.
 - **Integration:** MCP servers with explicit, versioned tool contracts.
-- **Generation:** Provider adapters; no single provider is mandatory.
+- **Source assets:** Optional, capability-verified asset-creation tools; no AI video-generation providers.
+- **Animation and footage:** Blender animates registered production assets and renders the final video.
 - **3D and animation:** Blender where appropriate.
 - **Post-production:** FFmpeg plus a human-review editing workflow.
 - **Media:** Local working storage with independent backup and optional cloud object storage.
@@ -31,10 +32,10 @@ These formats share the same production engine. Their profiles configure story s
 ## Core principles
 
 1. Human creative authority and final-cut approval.
-2. Hard approval gates; no chargeable generation without batch approval.
-3. Provider independence and verified model capability discovery.
+2. Hard approval gates; no chargeable asset creation or render spend without approval.
+3. Tool independence and verified asset-tool capability discovery.
 4. Persistent IDs and immutable, versioned production assets.
-5. No fabricated generation success: files and provider results must be verified.
+5. No fabricated production success: source assets, animation renders and encoded footage must be verified.
 6. Shot-level regeneration without rebuilding unrelated work.
 7. Budget reservations before generation and recorded actual costs.
 8. Traceable source, model, licence, prompt, and reference metadata.
@@ -81,4 +82,4 @@ Implement in small, verifiable increments on the existing main branch. Prefer do
 
 ## AURORA — Cinematic Animation Director
 
-AURORA is the integrated directing intelligence for both deterministic 3D animation and AI-generated cinematic animation. It works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. It directs shot-by-shot across 3D, AI-generated and hybrid methods. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md) and the reusable [Codex skill](agents/aurora/SKILL.md).
+AURORA is the integrated directing intelligence for asset-based animation. AI-assisted tools may create source assets such as concept images, textures or geometry, but finished footage is animated and rendered from registered production assets in Blender. AI video generators are explicitly excluded. AURORA works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md) and the reusable [Codex skill](agents/aurora/SKILL.md).
