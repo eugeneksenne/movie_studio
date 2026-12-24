@@ -146,3 +146,22 @@ AURORA is an integrated capability, not a separate application. Its design and r
 - **Phase 7:** complete an asset-based animated pilot and validate reusable character rigs and continuity across scenes.
 
 No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md and docs/architecture/CPP_3D_STYLES_INTEGRATION.md.
+
+
+## Production direction and continuity implementation overlay
+
+This overlay adds Diko-inspired workflow discipline without importing its external platform-specific generation paths. It is additive to the phases above; it does not imply implementation completion.
+
+- [ ] Define and version schemas for specialist task envelopes, shot production records, asset manifests, continuity constraints/impact reports, review findings, approval decisions and checkpoints.
+- [ ] Extend the existing Studio Core domain model (do not duplicate entities) with stable production hierarchy IDs and dependency edges from screenplay/asset versions through shots, takes, sequences and edits.
+- [ ] Implement bounded AURORA department routing with source-version pinning, explicit scope/exclusions, conflict surfacing and role-specific output contracts.
+- [ ] Implement asset identity / appearance-variant / immutable-version separation and provenance validation for characters, props, environments, rigs, materials, textures, animation actions and audio.
+- [ ] Implement shot-plan lifecycle and validated native C++ execution subset; reject missing required fields and unsupported capabilities before execution.
+- [ ] Implement independent review records with frame/timecode evidence, severity, confidence, smallest practical correction and retest criteria. Enforce human approval and prohibit author self-approval.
+- [ ] Implement dependency-impact traversal and bounded rebuild planning; preserve prior versions, takes and editorial history.
+- [ ] Implement durable production checkpoints and resume reconciliation with job idempotency keys and output checksums.
+- [ ] Add acceptance tests for routing, version identity, shot-schema validation, dependency impact, approval authority, interruption recovery and end-to-end C++ shot execution.
+
+**Exit criteria:** A real pilot can be resumed after interruption without duplicate jobs; a changed source asset produces a correct impact report; a shot can be independently reviewed and human-approved by exact version; and the native C++ engine executes a validated shot contract with registered output provenance. Documentation alone does not satisfy these criteria.
+
+See [Production Direction and Continuity specification](../architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md) and [AURORA playbook](../../agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md).
