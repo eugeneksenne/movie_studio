@@ -85,3 +85,11 @@ Implement in small, verifiable increments on the existing main branch. Prefer do
 ## AURORA — Cinematic Animation Director
 
 AURORA is the integrated directing intelligence for asset-based animation. AI-assisted tools may create source assets such as concept images, textures or geometry, but finished footage is animated and rendered from registered production assets through the evolving native C++ engine; Blender is optional. AI video generators are explicitly excluded. AURORA works through WorkBuddy and Studio Core; it is not a separate studio or source of truth. See [AURORA Directing System](docs/architecture/AURORA_DIRECTING_SYSTEM.md), the reusable [Codex skill](agents/aurora/SKILL.md), its [C++ 3D Styles playbook](agents/aurora/references/CPP_3D_STYLES_PLAYBOOK.md), [director guide](agents/aurora/references/DIRECTOR_GUIDE.md), [episode blueprints](agents/aurora/references/EPISODE_BLUEPRINTS.md), [animation and lip-sync playbook](agents/aurora/references/ANIMATION_AND_LIP_SYNC.md), and [review/QC playbook](agents/aurora/references/REVIEW_AND_QC.md).
+
+
+## Production direction and continuity
+
+Movie Studio's directing workflow uses bounded specialist departments coordinated by AURORA, with Studio Core as the sole source of truth. It adds versioned shot production records, stable asset identity/variant/version rules, independent evidence-based review, dependency-impact analysis and resumable production checkpoints. These are independently designed workflow principles; Diko is a reference, not a runtime dependency or imported codebase. Native C++ remains the primary 3D animation/rendering engine. No AI video-generation workflows are permitted.
+
+- [Production Direction and Continuity specification](docs/architecture/PRODUCTION_DIRECTION_AND_CONTINUITY.md)
+- [AURORA Production Direction and Continuity playbook](agents/aurora/references/PRODUCTION_DIRECTION_AND_CONTINUITY.md)
