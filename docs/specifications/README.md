@@ -29,3 +29,6 @@ Conflicts must be surfaced and resolved; never silently choose the more permissi
 Runtime/language, WorkBuddy invocation mechanism, local versus managed PostgreSQL, initial providers/models, pinned ArtCraft revision, storage vendor, and UI technology remain open. No API, model ID, price, credential, or native tool capability may be invented.
 
 A specification is not implementation evidence. Mark a capability operational only after code, tests and an end-to-end demonstration exist.
+
+| AURORA_DIRECTING_SYSTEM.md (architecture) | Dual-mode 3D, AI-generated and hybrid cinematic directing |
+| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |
