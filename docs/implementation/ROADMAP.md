@@ -11,22 +11,27 @@
 - [x] Define human approval gates, batch approval scope, budget reservations and usage ledger.
 - [x] Define asset registration, storage, verification, lineage, retention and portability.
 - [x] Define provider capability discovery, async generation lifecycle, retries and adapter conformance.
-- [x] Define ArtCraft assessment and Blender integration requirements.
+- [x] Define creative-tool adapter requirements; native C++ engine audit and integration remain a new implementation priority.
 - [x] Define WorkBuddy delegation, specialist roles, task envelopes and permissions.
 - [x] Define workspace UX, review and approval experience.
 - [x] Define security, privacy, operational deployment, backup, observability and acceptance testing.
 
 **Specification exit:** The implementation contracts are documented in docs/specifications/README.md. This does not mean the software has been built or validated.
 
-## Phase 0 — Environment and implementation decisions
+## Phase 0 — Native engine discovery and reproducible baseline
 
+- [ ] Locate the exact C++ source/workspace and runtime used by WorkBuddy to produce the successful short 3D animation.
+- [ ] Capture the source commit, build configuration, compiler/toolchain, graphics API, dependencies, runtime environment and invocation command.
+- [ ] Locate the produced video, source assets, scene/animation inputs, logs and render settings; record checksums and provenance.
+- [ ] Reproduce the existing short video from a clean, documented environment before changing engine code.
+- [ ] Inventory implemented engine capabilities and known limitations; distinguish verified features from assumptions.
 - [ ] Confirm implementation language/runtime and WorkBuddy execution conventions.
 - [ ] Add contribution, environment and local-development guidance.
 - [ ] Select local PostgreSQL development deployment.
 - [ ] Define initial asset storage path and backup policy.
 - [ ] Confirm workstation and remote/cloud execution boundaries.
 
-**Exit criteria:** Reproducible development environment and reviewed technical decisions.
+**Exit criteria:** The existing C++ animation workflow is located, its build/run path is documented, the short video is reproducible, and a capability/performance baseline is recorded. No engine rewrite is authorised by this phase.
 
 ## Phase 1 — Studio Core
 
@@ -76,11 +81,12 @@
 - [ ] Register immutable character, prop, environment, texture and material versions with reference lineage.
 - [ ] Add asset comparison, approval and dependency-impact reporting.
 
-**Exit criteria:** Approved source assets are retrieved, validated, prepared, registered and reusable in Blender. No generated video is accepted into the production pipeline.
+**Exit criteria:** Approved source assets are retrieved, validated, prepared, registered and reusable by the native C++ engine; optional DCC handoffs are separately tested. No generated video is accepted into the production pipeline.
 
 ## Phase 5 — Animation, rendering, voice and post-production
 
-- [ ] Implement Blender capability assessment and secure adapter.
+- [ ] Implement a capability-checked adapter for the existing C++ animation engine.
+- [ ] Add an optional Blender/DCC adapter only for validated complementary workflows.
 - [ ] Implement character rigging, deformation validation and reusable animation-action workflows.
 - [ ] Implement keyframe, procedural animation, constraints, simulation and approved motion-retargeting workflows.
 - [ ] Implement camera, lighting, scene staging and shot rendering.
@@ -89,7 +95,7 @@
 - [ ] Implement shot-to-scene and scene-to-sequence assembly, captions/subtitles and review masters.
 - [ ] Validate frame integrity, frame rate, resolution, colour and audio synchronisation.
 
-**Exit criteria:** A complete scene is animated from registered assets in Blender, rendered to verified frames and assembled into a review export. No AI video generation is used.
+**Exit criteria:** A complete scene is animated from registered assets in the native C++ engine, rendered to verified frames and assembled into a review export. Optional DCC tools may be used for approved specialist tasks. No AI video generation is used.
 
 ## Phase 6 — Quality and distribution
 
@@ -103,7 +109,7 @@
 
 ## Phase 7 — Pilot and scale
 
-- [ ] Produce a 3–5 minute asset-based animated pilot rendered from Blender scenes.
+- [ ] Produce a 3–5 minute asset-based animated pilot using the native C++ engine.
 - [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.\n- [ ] Review every pilot sequence in motion with sound; contact sheets alone do not satisfy acceptance.\n- [ ] Apply the 1–5 story, acting, composition, continuity, lighting, motion and technical rubric; resolve every score below 4 or record a human-approved exception.
 - [ ] Validate render interruption recovery, asset version recovery and backup restoration.
 - [ ] Add series and feature-film scale profiles.
@@ -123,11 +129,11 @@
 
 AURORA is an integrated capability, not a separate application. Its design and reusable Codex skill are documented, but runtime implementation remains pending.
 
-- **Phase 0:** validate Python/Blender compatibility, WorkBuddy invocation, workstation/cloud boundaries and pinned asset-tool capabilities. C++ is optional and requires profiling evidence.
-- **Phase 2:** implement verified Blender adapter paths with isolated execution, capability discovery and registered asset/render verification.
+- **Phase 0:** validate the existing C++ engine source/build/runtime, WorkBuddy invocation, workstation/cloud boundaries and pinned asset-tool capabilities. Python is the orchestration layer; Blender remains optional.
+- **Phase 2:** implement verified native C++ engine adapter paths with isolated execution, capability discovery and registered asset/render verification; add optional Blender/DCC adapter only where justified.
 - **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, asset planning and continuity/dependency analysis.
 - **Phase 4:** connect approved source-asset creation/import, cleanup, rig-readiness, versioning and registration. Do not integrate AI video generators.
-- **Phase 5:** demonstrate complete Blender asset-to-animation-to-render workflows with sound and editorial handoff.
+- **Phase 5:** demonstrate complete native C++ asset-to-animation-to-render workflows with sound and editorial handoff.
 - **Phase 7:** complete an asset-based animated pilot and validate reusable character rigs and continuity across scenes.
 
 No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md.
