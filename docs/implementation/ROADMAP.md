@@ -25,6 +25,7 @@
 - [ ] Locate the produced video, source assets, scene/animation inputs, logs and render settings; record checksums and provenance.
 - [ ] Reproduce the existing short video from a clean, documented environment before changing engine code.
 - [ ] Inventory implemented engine capabilities and known limitations; distinguish verified features from assumptions.
+- [ ] Review selected C++ 3D Styles recipes as technique references; record source commit, recipe IDs, relevant source paths, transferable principles and licence/provenance constraints. Do not bulk-import the catalogue.
 - [ ] Confirm implementation language/runtime and WorkBuddy execution conventions.
 - [ ] Add contribution, environment and local-development guidance.
 - [ ] Select local PostgreSQL development deployment.
@@ -90,12 +91,14 @@
 - [ ] Implement character rigging, deformation validation and reusable animation-action workflows.
 - [ ] Implement keyframe, procedural animation, constraints, simulation and approved motion-retargeting workflows.
 - [ ] Implement camera, lighting, scene staging and shot rendering.
+- [ ] Evaluate and port selected C++ 3D Styles techniques into native engine modules; require matched A/B renders, motion review, performance measurements and licence/provenance records before acceptance.
 - [ ] Render verified image sequences and encode footage through FFmpeg or an approved equivalent.
-- [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.\n- [ ] Integrate optional Rhubarb Lip Sync only after installation, version, rig-control mapping and output quality are verified.
+- [ ] Implement voice and audio adapters, dialogue sync, ambience, effects and music mix workflows.
+- [ ] Integrate optional Rhubarb Lip Sync only after installation, version, rig-control mapping and output quality are verified.
 - [ ] Implement shot-to-scene and scene-to-sequence assembly, captions/subtitles and review masters.
 - [ ] Validate frame integrity, frame rate, resolution, colour and audio synchronisation.
 
-**Exit criteria:** A complete scene is animated from registered assets in the native C++ engine, rendered to verified frames and assembled into a review export. Optional DCC tools may be used for approved specialist tasks. No AI video generation is used.
+**Exit criteria:** A complete scene is animated from registered assets in the native C++ engine, rendered to verified frames and assembled into a review export. At least one selected reference technique is tested against a baseline or explicitly rejected with evidence. Optional DCC tools may be used for approved specialist tasks. No AI video generation is used.
 
 ## Phase 6 — Quality and distribution
 
@@ -110,7 +113,9 @@
 ## Phase 7 — Pilot and scale
 
 - [ ] Produce a 3–5 minute asset-based animated pilot using the native C++ engine.
-- [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.\n- [ ] Review every pilot sequence in motion with sound; contact sheets alone do not satisfy acceptance.\n- [ ] Apply the 1–5 story, acting, composition, continuity, lighting, motion and technical rubric; resolve every score below 4 or record a human-approved exception.
+- [ ] Validate reusable character rigs, animation actions and repeatable character continuity across scenes.
+- [ ] Review every pilot sequence in motion with sound; contact sheets alone do not satisfy acceptance.
+- [ ] Apply the 1–5 story, acting, composition, continuity, lighting, motion and technical rubric; resolve every score below 4 or record a human-approved exception.
 - [ ] Validate render interruption recovery, asset version recovery and backup restoration.
 - [ ] Add series and feature-film scale profiles.
 - [ ] Measure generation cost, production time and quality.
@@ -129,11 +134,11 @@
 
 AURORA is an integrated capability, not a separate application. Its design and reusable Codex skill are documented, but runtime implementation remains pending.
 
-- **Phase 0:** validate the existing C++ engine source/build/runtime, WorkBuddy invocation, workstation/cloud boundaries and pinned asset-tool capabilities. Python is the orchestration layer; Blender remains optional.
+- **Phase 0:** validate the existing C++ engine source/build/runtime, WorkBuddy invocation, workstation/cloud boundaries and pinned asset-tool capabilities. Review selected C++ 3D Styles examples as external references only; Python is the orchestration layer and Blender remains optional.
 - **Phase 2:** implement verified native C++ engine adapter paths with isolated execution, capability discovery and registered asset/render verification; add optional Blender/DCC adapter only where justified.
 - **Phase 3:** implement AURORA skill execution, structured shot-plan schema, directing roles, asset planning and continuity/dependency analysis.
 - **Phase 4:** connect approved source-asset creation/import, cleanup, rig-readiness, versioning and registration. Do not integrate AI video generators.
-- **Phase 5:** demonstrate complete native C++ asset-to-animation-to-render workflows with sound and editorial handoff.
+- **Phase 5:** demonstrate complete native C++ asset-to-animation-to-render workflows with sound and editorial handoff; adapt selected C++ 3D Styles techniques only through matched native-engine tests and provenance tracking.
 - **Phase 7:** complete an asset-based animated pilot and validate reusable character rigs and continuity across scenes.
 
-No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md.
+No AURORA milestone is complete until the corresponding acceptance evidence exists. See docs/architecture/AURORA_DIRECTING_SYSTEM.md and docs/architecture/CPP_3D_STYLES_INTEGRATION.md.
