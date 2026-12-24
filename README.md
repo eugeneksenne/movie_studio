@@ -18,6 +18,7 @@ The studio supports cinematic live-action-style productions, animation, and hybr
 - **Animation and footage:** Existing C++-based animation/rendering workflow is the primary engine to audit and evolve; Blender or other DCC tools are optional adapters when they add measurable value.
 - **3D and animation:** Native C++ engine first; optional external tools only by validated capability.
 - **Style and cinematography references:** [C++ 3D Styles](https://github.com/petergpt/cpp-3d-styles) — a curated library of C++ visual-style studies, cinematic examples and Code-to-Video workflows. Use selected recipes as reference material and adapt proven techniques to Movie Studio's native engine; do not replace the engine or import the full catalogue/media package.
+- **Character preparation and motion intake:** [Just Add Z](https://github.com/lurkar/just-add-z) — an optional evaluation candidate for image-to-3D character assets, humanoid rigging, Mixamo/BVH motion retargeting, diagnostic motion checks and GLB/FBX handoff. The native C++ engine remains the production renderer. No AI video features; Blender is not mandatory; model/dependency licences and local-server security must be reviewed before use. See [Just Add Z Integration](docs/architecture/JUST_ADD_Z_INTEGRATION.md).
 - **Post-production:** FFmpeg plus a human-review editing workflow.
 - **Media:** Local working storage with independent backup and optional cloud object storage.
 - **Publishing:** Manual. A human must explicitly approve and publish every release.
