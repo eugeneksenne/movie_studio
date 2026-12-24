@@ -76,7 +76,7 @@ Every shot must have a dramatic reason and a defined edit function. Record:
 - dialogue, ambience, effects, music, sync and transition intent;
 - asset-creation route and provenance;
 - animation method, rig/action dependencies and validation;
-- Blender scene/render settings, frame range, output profile and acceptance criteria;
+- native-engine scene/render settings, frame range, output profile and acceptance criteria; optional DCC settings only when selected;
 - ordered immutable references, risks and downstream dependencies.
 
 Do not mark a shot ready when essential geography, asset, screenplay, capability or approval inputs are unknown. Mark unknowns explicitly.
