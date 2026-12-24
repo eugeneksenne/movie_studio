@@ -18,6 +18,9 @@ Status: Baseline implementation specification set. Implementation is not implied
 | OPERATIONS_SPECIFICATION.md | Environments, deployment, backup, restore and observability |
 | TESTING_ACCEPTANCE_SPECIFICATION.md | Test layers, invariants and phase acceptance |
 
+| AURORA_DIRECTING_SYSTEM.md (architecture) | Dual-mode 3D, AI-generated and hybrid cinematic directing |
+| agents/aurora/SKILL.md | Reusable Codex directing skill and operating constitution |
+
 ## Authority
 
 Studio Core PostgreSQL is authoritative for workflow, permissions, approvals, budgets and relationships. Registered immutable asset versions are authoritative for media lineage. Portable manifests and append-only task logs are recovery evidence, not competing databases. Provider and creative-tool state is external evidence.
